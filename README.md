@@ -1,65 +1,69 @@
+<div align="center">
+
 # ContourMPQ
 
-**Boundary-Localized Output Probes for Mixed-Precision Quantization of MedSAM**  
-Kaibing Hu, Cenwei Zhang, and Lei You
+**Boundary-Localized Output Probes for Mixed-Precision Quantization of MedSAM**
 
-This repository contains the implementation for the matched AvgW3/A3 Polyp experiments in the ContourMPQ preprint. It provides the four mixed-precision methods, the uniform W3/A3 baseline, the MedSAM FP32 reference evaluation, and the score aggregation for Tables 2–3, Figures 4–5, and the corresponding appendix intervals. The license for the ContourMPQ code is pending author confirmation. Third-party notices are included separately. [Third-party notices](THIRD_PARTY_NOTICES.md)
+Kaibing Hu · Cenwei Zhang · Lei You
 
-## Environment
+[Method](#method) · [Quick start](#quick-start) · [Polyp results](#polyp-results) · [Reproduction guide](docs/reproduction.md)
 
-Use Linux, Python 3.12, and a CUDA-capable NVIDIA GPU. The archived experiment used the PyTorch 2.7.1 and torchvision 0.22.1 CUDA 12.8 builds with Brevitas 0.12.0. Run the commands from this repository's root. [PyTorch installation instructions](https://pytorch.org/get-started/previous-versions/)
+</div>
 
-~~~bash
-python3.12 -m venv .venv
-source .venv/bin/activate
-python -m pip install torch==2.7.1 torchvision==0.22.1 \
-  --index-url https://download.pytorch.org/whl/cu128
-python -m pip install -r requirements.txt
+## Method
+
+ContourMPQ allocates weight bits across the attention and MLP groups of MedSAM ViT-B. It measures how each candidate quantization action changes the decoder logits near the FP32 mask boundary. It then uses these costs to select an exact parameter-weighted average bit budget.
+
+~~~mermaid
+flowchart LR
+    A["FP32 MedSAM logits"] --> B["Radius-2 pseudo-boundary band"]
+    C["Probe one encoder group and candidate weight bit<br/>Fixed A3 activations"] --> D["Mean squared logit error in the band"]
+    B --> D
+    D --> E["Monotone cost envelope"]
+    E --> F["Exact AvgW3 assignment<br/>Dynamic programming"]
 ~~~
 
-## Inputs and cohort
+The matched AvgW3/A3 study holds the quantizer and calibration data fixed while comparing boundary-localized, global MSE, inverse-slope, and soft boundary-weighted scores. Uniform W3/A3 and FP32 MedSAM provide fixed references.
 
-Obtain the MedSAM ViT-B checkpoint and the three Polyp datasets from their providers. Place the checkpoint under `checkpoints/medsam_vit_b.pth`. The launcher verifies the paper's checkpoint SHA-256. [MedSAM ViT-B weights](https://zenodo.org/records/10689643)
+## Quick start
 
-| Directory under `data/` | Images | Data source |
-| --- | ---: | --- |
-| Kvasir-SEG | 1,000 | [Kvasir-SEG](https://datasets.simula.no/kvasir-seg/) |
-| CVC-ColonDB | 380 | The CVC-ColonDB folder in [PraNet's test data](https://github.com/DengPingFan/PraNet#2-data-preparation) |
-| CVC-ClinicDB | 612 | The full [CVC-ClinicDB](https://polyp.grand-challenge.org/CVCClinicDB/) |
-
-Each dataset root needs `images/` and `masks/` subdirectories. Match each mask's filename stem to its image. Preserve the original Kvasir-SEG JPG filenames and use `1.png` through `380.png` for CVC-ColonDB and `1.png` through `612.png` for CVC-ClinicDB. If the CVC-ClinicDB download contains TIFF files, convert images and masks losslessly to PNG while keeping the numeric stems. The launcher checks the order and identities against the locked case lists before starting.
-
-The complete pool contains 1,992 cases. Each Cal32 draw uses 32 images (11 Kvasir, 11 ColonDB, and 10 ClinicDB), leaving 1,960 non-calibration cases for that draw. The fixed holdout excludes the 398 development cases and the union of 345 images used by any of the 12 calibration draws, leaving 677 Kvasir, 192 ColonDB, and 380 ClinicDB cases. [Fixed holdout manifest](manifests/holdout1249.json)
-
-## Matched evaluation
-
-Launch a single method and draw by choosing a visible CUDA device. This example runs ContourMPQ on seed 43. Add `--dry-run` to inspect the underlying command.
+From the repository root, use Python 3.12 to inspect the command for a single Cal32 draw. The dry run only prints the parameters.
 
 ~~~bash
-python -m contourmpq run \
+python -m contourmpq run --dry-run \
   --method contourmpq --seed 43 --device cuda:0 \
   --data-root data --checkpoint checkpoints/medsam_vit_b.pth \
   --output runs/contourmpq-seed43
 ~~~
 
-Repeat with seeds 43–54 and methods `contourmpq`, `global-mse`, `inverse-slope`, and `weighted-boundary`. The uniform method also writes the FP32 evaluation. Use one seed-43 Uniform run for the two fixed holdout references. The mixed-precision methods share the exact parameter-weighted AvgW3 budget, fixed A3, probe allocator, candidate grid, and calibration inputs. The four variants differ in the score used for the group-bit actions. The accuracy evaluation uses Brevitas quantization and deterministic boxes from the ground-truth masks.
+For a CUDA run, set up the PyTorch and Brevitas environment and prepare the MedSAM weights and Polyp data. The same guide shows how to score the saved masks and regenerate the tables and paired intervals. [Installation and reproduction](docs/reproduction.md)
 
-Each run produces `results/results.json` and cached binary predictions under its output directory. The Polyp surface scorer reads the saved predictions and computes the paper's seven metrics on the fixed holdout. Surface BF1 matches mask-surface pixels at 2 px on the 1,024 × 1,024 grid. The legacy `boundary_f1` field in results.json measures Band F1.
+## Polyp results
 
-~~~bash
-python -m contourmpq score \
-  --run-dir runs/contourmpq-seed43 --data-root data \
-  --output scores/contourmpq-seed43.csv
-~~~
+ContourMPQ improves over Global-MSE MPQ on the fixed **1,249-case holdout**, with **12 calibration draws** at AvgW3/A3. Positive values favor ContourMPQ.
 
-Use the same method/seed convention for the other score files. Score the Uniform run as `scores/uniform.csv` and score its FP32 predictions using `--fp32` and `--output scores/fp32.csv`. To score a draw's larger evaluation pool, set `--cohort full1960`.
+| Paired effect | Mean | 95% confidence interval |
+| --- | ---: | ---: |
+| Dice gain (percentage points) | +2.04 | [1.00, 3.17] |
+| Surface BF1 gain | +0.0227 | [0.0113, 0.0351] |
+| Surface HD95 reduction (px) | 5.16 | [2.19, 8.47] |
 
-~~~bash
-python -m contourmpq summarize --scores-dir scores --output recomputed
-~~~
+The aggregate CSVs cover Tables 2–3 (Polyp), Figures 4–5, and the appendix intervals. [Reference results](reference/README.md)
 
-The summary uses equal dataset weight and 20,000 paired resamples of calibration draws and cases. It matches methods by dataset, case, and draw and treats Uniform and FP32 as fixed references. The reference directory contains the holdout aggregates from the preprint. [Reported results](reference/)
+## Repository layout
 
-## Source provenance
+| Path | Contents |
+| --- | --- |
+| [contourmpq/](contourmpq/) | Command line interface, surface metrics, and paired statistics |
+| [pilot_dual/](pilot_dual/) | Matched quantization methods and bit allocation |
+| [pilot_phase1/](pilot_phase1/) | Polyp data loader and legacy metrics |
+| [segment_anything/](segment_anything/) | Adapted model code used by MedSAM |
+| [manifests/](manifests/) | Locked calibration draws, development split, and fixed holdout |
+| [reference/](reference/) | Aggregate Polyp results and confidence intervals |
+| [tests/](tests/) | Quantization probe and evaluation regression tests |
 
-The source snapshot comes from the archived Inverse-slope Polyp runs for seeds 46–54. It contains the implementations of all five matched quantized methods. The packaged changes make data paths configurable, preserve source provenance when running from an extracted ZIP, and name the Uniform and FP32 prediction caches. The release checksum file records the archived source revision and the packaged files. [Source checksums](source-checksums.json)
+## Citation and attribution
+
+Kaibing Hu, Cenwei Zhang, and Lei You. *ContourMPQ: Boundary-Localized Output Probes for Mixed-Precision Quantization of MedSAM*. [Citation metadata](CITATION.cff)
+
+The bundled model code retains its upstream notices and licenses. [Third-party notices](THIRD_PARTY_NOTICES.md)

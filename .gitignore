@@ -12,3 +12,5 @@ recomputed/
 *.pth
 *.pt
 *.npz
+
+.pytest_cache/

@@ -1,11 +1,11 @@
 {
   "archived_source_commit": "c70224f5ee17bf0111938f2ab9cab98b29efc57d",
   "sha256": {
-    ".gitignore": "da1979a89f409ae5e0921db01084389f4fd052076ac467cc4cab5dee99c0a809",
+    ".gitignore": "049075b5e927b44dd9683f6e6ba744d7c9a64ded687e2de641c22e4b31bf66d2",
     "CITATION.cff": "4835a3c147d7eafed51d9ad811e413a6c17fdbb7554fd5c4bbac537a1df47de9",
     "LICENSES/apache-2.0.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
     "LICENSES/mit-tinyvit.txt": "a6fd7405fa1855dda8e6333a46bb47e1c78a98a7414b9be20f8bbe90d35be1f6",
-    "README.md": "a886885539c4dde03f343e242d246a1d19cdfc78ec5c222877f96551a0c4ca4b",
+    "README.md": "9fac6c0f14858a2ceaf47e55dcf6c3feefbe1a91ecf4731ab57a3091a378222d",
     "THIRD_PARTY_NOTICES.md": "a6f6ea5bd46d7cc9c0876c20d89a1e804f800fffbf33448bcefdfd83c6c6a5d5",
     "contourmpq/__init__.py": "00eced537dee1b8fe9256428312b801ab9fbe46d409af1aa00c084627a239982",
     "contourmpq/__main__.py": "1979cf644915439b4602c055dc759f784400fe5506fd8a22d56363fc61a78798",
@@ -13,6 +13,8 @@
     "contourmpq/protocol.py": "9b323b3493176e93e99d4e597c4d69cf04b1c3fecb3a83577e42089987753498",
     "contourmpq/provenance.py": "48b9e4f9209501ea75353f539e68e420af1afeafa63f567b407594c7930a7192",
     "contourmpq/scoring.py": "cfa273bffcc16f85d52f35d2777567d9a12cededd012657e13217ee11edafdb9",
+    "docs/data.md": "6b44b74f09a9a2f902d5e9b1719f1427442f7302c6861170227e2d63b7c92868",
+    "docs/reproduction.md": "c32d2192415025056ea75c4de08823d1f692e8be71f624e505a1ebb57503b003",
     "manifests/holdout1249.json": "6833d7fd69450e9f86df203c209fda2f6dde34cd6794c780d1ea550ca73422a0",
     "manifests/locked/evaluation_398.json": "ddeac67adf5628b8f5428298665c1e0d330692f621d2014bb9930de517b08f15",
     "manifests/locked/seed43_calibration.json": "97ebe0d1a2c97fb8cde7c1fdccdeb56d62b2ec9df3cff87e115f1b68e9a678f0",
@@ -57,6 +59,7 @@
     "pilot_phase1/dataset.py": "511c361a323e1a2edb49163b21162daf36ee0f297a41c36c61f0d27cb1c778f8",
     "pilot_phase1/metrics.py": "87cca21408beabbc77cc04a71ae4142faf4db34091f9c3a4222bd98edcdd3442",
     "quantization.py": "71b9180851c45bc7472aae2c537f6ae41e6db24d001df2133f65156c9481b6c1",
+    "reference/README.md": "34cfd563355e16a338832764d2959e801021c1fe099224568dd389486b528224",
     "reference/appendix-holdout-intervals.csv": "6a873b7373dd64a89bb18277252be2a4d1207c308b7e368ed91c5b5560aeb885",
     "reference/dataset-holdout-effects.csv": "efffaf6b8b1c7636d1f8a920bc009121922593af8d1022783505c7fd39da57c8",
     "reference/paired-holdout-effects.csv": "2303ad0fe59a3ec6e47c35ec5ea2d41b367edd274c58e79fa8c9fb3eb65e9d1d",
@@ -77,6 +80,8 @@
     "segment_anything/predictor.py": "f4125a596a7871043c3f29217b9ff69dfc779490beec2f743d71d8ffe8c51a40",
     "segment_anything/utils/__init__.py": "5f0b78fc8a07e575fded364917a215ebb440df00d90c789d9a3d801fee6f1223",
     "segment_anything/utils/amg.py": "a308a3908bdab30515e0f68f4f3ff7dfd00a35055106b4e83635dc0c5df2ef11",
-    "segment_anything/utils/transforms.py": "6351ec01f61abfb69a529bb7de105f86a52d519e5d25c004c96b0e483b9791af"
+    "segment_anything/utils/transforms.py": "6351ec01f61abfb69a529bb7de105f86a52d519e5d25c004c96b0e483b9791af",
+    "tests/test_boundary_displacement_probe.py": "48e5d752d11cc811ceb25cf8c2bc0947b8040635c3647695d56176b80ffc9c97",
+    "tests/test_evaluation_acceleration.py": "ab601af24d276ad755658d637ac4af826fee602b9a6a19bc08a11fd005724a33"
   }
 }
