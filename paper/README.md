@@ -18,4 +18,8 @@ The command reads the released aggregate CSVs in `reference/`, writes the PGFPlo
 
 To render artifacts from a rerun, point the same command to the directory produced by `contourmpq summarize`. The scalar metrics and each draw's plotted values then come from the rerun's case-score CSVs. The matched evaluation begins with the three Polyp datasets, the official MedSAM ViT-B weights, and CUDA. [Evaluation and scoring](../docs/reproduction.md)
 
-The method schematic in Figure 1 accompanies the manuscript. Figure 2 draws on a selected probe trace, and Figure 3 draws on saved case masks and the adapted baselines. Table 1, the ISIC block of Table 3, the appendix full-pool comparisons, and the radius sensitivity study come from separate experiment records.
+The README image is rendered from the original Figure 1 artwork in the preprint source. [Figure 1 preview](figures/contourmpq-overview.png) Figure 2 draws on a selected probe trace, and Figure 3 draws on saved case masks and the adapted baselines. Table 1, the ISIC block of Table 3, the appendix full-pool comparisons, and the radius sensitivity study come from separate experiment records.
+
+## Verification
+
+With the release CSVs and pdfLaTeX, both regenerated figures match the preprint pixel for pixel at 420 dpi. The Table 2 and appendix LaTeX fragments match the manuscript source. All 54 Polyp cells in Table 3 match, including bold and underlined rankings.

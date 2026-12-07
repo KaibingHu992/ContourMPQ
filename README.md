@@ -4,7 +4,9 @@
 
 **Boundary-Localized Output Probes for Mixed-Precision Quantization of MedSAM**
 
-Kaibing Hu · Cenwei Zhang · Lei You
+**Paper authors**
+
+**Kaibing Hu** · **Cenwei Zhang** · **Lei You**
 
 [Method](#method) · [Quick start](#quick-start) · [Polyp results](#polyp-results) · [Paper replay](paper/README.md) · [Reproduction guide](docs/reproduction.md)
 
@@ -14,14 +16,7 @@ Kaibing Hu · Cenwei Zhang · Lei You
 
 ContourMPQ allocates weight bits across the attention and MLP groups of MedSAM ViT-B. It measures how each candidate quantization action changes the decoder logits near the FP32 mask boundary. It then uses these costs to select an exact parameter-weighted average bit budget.
 
-~~~mermaid
-flowchart LR
-    A["FP32 MedSAM logits"] --> B["Radius-2 pseudo-boundary band"]
-    C["Probe one encoder group and candidate weight bit<br/>Fixed A3 activations"] --> D["Mean squared logit error in the band"]
-    B --> D
-    D --> E["Monotone cost envelope"]
-    E --> F["Exact AvgW3 assignment<br/>Dynamic programming"]
-~~~
+![Figure 1 from the ContourMPQ preprint](paper/figures/contourmpq-overview.png)
 
 The matched AvgW3/A3 study holds the quantizer and calibration data fixed while comparing boundary-localized, global MSE, inverse-slope, and soft boundary-weighted scores. Uniform W3/A3 and FP32 MedSAM provide fixed references.
 
@@ -73,7 +68,7 @@ This replay uses Python and pdfLaTeX. The CUDA evaluation and the case-level sco
 | [segment_anything/](segment_anything/) | Adapted model code used by MedSAM |
 | [manifests/](manifests/) | Locked calibration draws, development split, and fixed holdout |
 | [reference/](reference/) | Polyp results, confidence intervals, and dataset-level draw effects |
-| [paper/](paper/) | Original PGFPlots templates, strip positions, and replay guide |
+| [paper/](paper/) | Paper overview, original PGFPlots templates, and replay guide |
 | [scripts/reproduce/](scripts/reproduce/) | Paper replay entry point |
 | [tests/](tests/) | Quantization probe and evaluation regression tests |
 
