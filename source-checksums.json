@@ -2,10 +2,10 @@
   "archived_source_commit": "c70224f5ee17bf0111938f2ab9cab98b29efc57d",
   "sha256": {
     ".gitignore": "049075b5e927b44dd9683f6e6ba744d7c9a64ded687e2de641c22e4b31bf66d2",
-    "CITATION.cff": "4835a3c147d7eafed51d9ad811e413a6c17fdbb7554fd5c4bbac537a1df47de9",
+    "CITATION.cff": "98d773fa8f54b87eaf95b39fa7aa1b77a3ba007814ac85c185199c6f175cccb1",
     "LICENSES/apache-2.0.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
     "LICENSES/mit-tinyvit.txt": "a6fd7405fa1855dda8e6333a46bb47e1c78a98a7414b9be20f8bbe90d35be1f6",
-    "README.md": "9fac6c0f14858a2ceaf47e55dcf6c3feefbe1a91ecf4731ab57a3091a378222d",
+    "README.md": "f19c6c48dced5234474852ec294f024c592e580fe454f1dead98af21b4d7b0ca",
     "THIRD_PARTY_NOTICES.md": "a6f6ea5bd46d7cc9c0876c20d89a1e804f800fffbf33448bcefdfd83c6c6a5d5",
     "contourmpq/__init__.py": "00eced537dee1b8fe9256428312b801ab9fbe46d409af1aa00c084627a239982",
     "contourmpq/__main__.py": "1979cf644915439b4602c055dc759f784400fe5506fd8a22d56363fc61a78798",

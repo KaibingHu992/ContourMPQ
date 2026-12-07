@@ -27,9 +27,12 @@ The matched AvgW3/A3 study holds the quantizer and calibration data fixed while 
 
 ## Quick start
 
-From the repository root, use Python 3.12 to inspect the command for a single Cal32 draw. The dry run only prints the parameters.
+Clone the repository and use Python 3.12 to inspect the command for a single Cal32 draw. The dry run only prints the parameters.
 
 ~~~bash
+git clone https://github.com/KaibingHu992/ContourMPQ.git
+cd ContourMPQ
+
 python -m contourmpq run --dry-run \
   --method contourmpq --seed 43 --device cuda:0 \
   --data-root data --checkpoint checkpoints/medsam_vit_b.pth \
