@@ -1,0 +1,7505 @@
+{
+  "case_count": 1249,
+  "domain_counts": {
+    "Kvasir": 677,
+    "ColonDB": 192,
+    "ClinicDB": 380
+  },
+  "primary_common_sha256": "d3ee0f44662fb4c396d0164f6ac66f12ce6fe94800718989e394fbb826d9f253",
+  "entries": [
+    {
+      "case_id": "cju0qkwl35piu0993l0dewei2.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 0
+    },
+    {
+      "case_id": "cju0rx1idathl0835detmsp84.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 4
+    },
+    {
+      "case_id": "cju0s690hkp960855tjuaqvv0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 6
+    },
+    {
+      "case_id": "cju0sxqiclckk08551ycbwhno.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 8
+    },
+    {
+      "case_id": "cju0t4oil7vzk099370nun5h9.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 9
+    },
+    {
+      "case_id": "cju0u2g7pmnux0801vkk47ivj.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 11
+    },
+    {
+      "case_id": "cju13cgqmnhwn0988yrainhcp.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 15
+    },
+    {
+      "case_id": "cju13fwthn9mq0835gacxgy01.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 16
+    },
+    {
+      "case_id": "cju13hp5rnbjx0835bf0jowgx.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 17
+    },
+    {
+      "case_id": "cju14g8o4xui30878gkgbrvqj.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 18
+    },
+    {
+      "case_id": "cju14pxbaoksp0835qzorx6g6.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 20
+    },
+    {
+      "case_id": "cju15mhjczc8z0801kit5c6di.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 24
+    },
+    {
+      "case_id": "cju15ptjtppz40988odsm9azx.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 25
+    },
+    {
+      "case_id": "cju15wdt3zla10801odjiw7sy.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 26
+    },
+    {
+      "case_id": "cju160wshltz10993i1gmqxbe.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 27
+    },
+    {
+      "case_id": "cju16ach3m1da0993r1dq3sn2.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 28
+    },
+    {
+      "case_id": "cju16b6ynq8e40988m8vx0xnj.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 29
+    },
+    {
+      "case_id": "cju16whaj0e7n0855q7b6cjkm.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 33
+    },
+    {
+      "case_id": "cju171py4qiha0835u8sl59ds.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 34
+    },
+    {
+      "case_id": "cju17bz250pgd0799u1hqkj5u.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 36
+    },
+    {
+      "case_id": "cju17g6ykn1cs0993dww6qdi8.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 37
+    },
+    {
+      "case_id": "cju17r8il13910799dr2wme2e.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 40
+    },
+    {
+      "case_id": "cju17v6ih0u7808783zcbg1jy.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 41
+    },
+    {
+      "case_id": "cju1819curo000988pd5xcqme.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 44
+    },
+    {
+      "case_id": "cju1871y11d6r0799k6cw4yze.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 46
+    },
+    {
+      "case_id": "cju18849rrsgr0988p90hkygb.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 47
+    },
+    {
+      "case_id": "cju18gzrq18zw0878wbf4ftw6.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 48
+    },
+    {
+      "case_id": "cju18ibp219ub08783i6o98g7.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 49
+    },
+    {
+      "case_id": "cju1alwgo30z60855fm3y23sm.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 51
+    },
+    {
+      "case_id": "cju1amqw6p8pw0993d9gc5crl.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 52
+    },
+    {
+      "case_id": "cju1aqqv02qwz0878a5cyhr67.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 53
+    },
+    {
+      "case_id": "cju1ats0y372e08011yazcsxm.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 54
+    },
+    {
+      "case_id": "cju1b75x63ddl0799sdp0i2j3.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 57
+    },
+    {
+      "case_id": "cju1bhnfitmge0835ynls0l6b.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 58
+    },
+    {
+      "case_id": "cju1bm8063nmh07996rsjjemq.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 59
+    },
+    {
+      "case_id": "cju1c4fcu40hl07992b8gj0c8.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 63
+    },
+    {
+      "case_id": "cju1c8ffau5770835g0g343o8.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 65
+    },
+    {
+      "case_id": "cju1cbokpuiw70988j4lq1fpi.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 66
+    },
+    {
+      "case_id": "cju1cdxvz48hw0801i0fjwcnk.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 67
+    },
+    {
+      "case_id": "cju1cfhyg48bb0799cl5pr2jh.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 68
+    },
+    {
+      "case_id": "cju1cj3f0qi5n0993ut8f49rj.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 69
+    },
+    {
+      "case_id": "cju1csmlc4ht10799b8ymmghg.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 72
+    },
+    {
+      "case_id": "cju1cu1u2474n0878tt7v4tdr.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 73
+    },
+    {
+      "case_id": "cju1d31sp4d4k0878r3fr02ul.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 76
+    },
+    {
+      "case_id": "cju1d50a94qf50855wsowacrc.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 77
+    },
+    {
+      "case_id": "cju1d96gsv62d09881b3wecw2.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 78
+    },
+    {
+      "case_id": "cju1ddr6p4k5z08780uuuzit2.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 79
+    },
+    {
+      "case_id": "cju1dg44i4z3w0801nyz4p6zf.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 81
+    },
+    {
+      "case_id": "cju1dhfok4mhe0878jlgrag0h.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 82
+    },
+    {
+      "case_id": "cju1dia8hvc6v098827mgffnm.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 83
+    },
+    {
+      "case_id": "cju1djtprvd7b0988thwwrg09.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 84
+    },
+    {
+      "case_id": "cju1dnz61vfp40988e78bkjga.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 85
+    },
+    {
+      "case_id": "cju1dq3x1vgx109889c7wyirg.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 86
+    },
+    {
+      "case_id": "cju1drnhbrb9409935wi7vkhg.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 87
+    },
+    {
+      "case_id": "cju1efbr0rqxz09931z0lf4vf.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 88
+    },
+    {
+      "case_id": "cju1egh885m1l0855ci1lt37c.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 89
+    },
+    {
+      "case_id": "cju1ejj7dvqfa0835ra184v5m.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 91
+    },
+    {
+      "case_id": "cju1euant5l960878iqj5vvto.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 93
+    },
+    {
+      "case_id": "cju1euuc65wm00799m4sjdnnn.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 94
+    },
+    {
+      "case_id": "cju1ewnoh5z030855vpex9uzt.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 95
+    },
+    {
+      "case_id": "cju1f320ewfyu0988ndz6blh5.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 98
+    },
+    {
+      "case_id": "cju1f5x1164xv08555654c24r.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 99
+    },
+    {
+      "case_id": "cju1f79yhsb5w0993txub59ol.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 100
+    },
+    {
+      "case_id": "cju1f8w0t65en0799m9oacq0q.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 101
+    },
+    {
+      "case_id": "cju1fm3id6gl50801r3fok20c.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 106
+    },
+    {
+      "case_id": "cju1fmsyf6gxb0801cimx2gle.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 107
+    },
+    {
+      "case_id": "cju1fr4etsmrr09933u4t4aql.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 108
+    },
+    {
+      "case_id": "cju1fuoa4wmc50835qfd11sp9.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 110
+    },
+    {
+      "case_id": "cju1g4nsb6ngy0799l4ezm8ab.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 113
+    },
+    {
+      "case_id": "cju1gghyjwxt80835vx0wgxw0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 114
+    },
+    {
+      "case_id": "cju1gkndf6yi10801o1qnje19.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 116
+    },
+    {
+      "case_id": "cju1gv7106qd008784gk603mg.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 117
+    },
+    {
+      "case_id": "cju1h5w4wxajx0835mc954kxy.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 118
+    },
+    {
+      "case_id": "cju1haab178i70799tk9z8y8x.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 120
+    },
+    {
+      "case_id": "cju1hhj6mxfp90835n3wofrap.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 121
+    },
+    {
+      "case_id": "cju1hp9i2xu8e0988u2dazk7m.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 124
+    },
+    {
+      "case_id": "cju1hs0za7jha0855vj0mdrjt.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 125
+    },
+    {
+      "case_id": "cju1hyolc7aqu0878rrkfn1lr.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 126
+    },
+    {
+      "case_id": "cju2hdr06v2bq0799mbm3bks1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 127
+    },
+    {
+      "case_id": "cju2hewssldzx0835ep795xu0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 128
+    },
+    {
+      "case_id": "cju2hos57llxm08359g92p6jj.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 133
+    },
+    {
+      "case_id": "cju2htabevq9108015qjei0x7.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 135
+    },
+    {
+      "case_id": "cju2hugv9vget0799hhk7ksvg.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 136
+    },
+    {
+      "case_id": "cju2hw5gjlr5h0988so2qqres.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 137
+    },
+    {
+      "case_id": "cju2hx006vidl0799igm81vmh.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 138
+    },
+    {
+      "case_id": "cju2i03ptvkiu0799xbbd4det.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 139
+    },
+    {
+      "case_id": "cju2i3hzclw3o0988rrgh911i.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 140
+    },
+    {
+      "case_id": "cju2i6acqvo6l0799u20fift8.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 141
+    },
+    {
+      "case_id": "cju2i8br1vqtd08784u6vmcjk.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 142
+    },
+    {
+      "case_id": "cju2igw4gvxds0878808qj398.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 144
+    },
+    {
+      "case_id": "cju2ij9uiic2l09933ljiv6gm.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 145
+    },
+    {
+      "case_id": "cju2lejzcy4pc0878c9rlonot.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 148
+    },
+    {
+      "case_id": "cju2lz8vqktne0993fuym6drw.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 150
+    },
+    {
+      "case_id": "cju2ma647l0nj0993ot4deq2q.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 153
+    },
+    {
+      "case_id": "cju2mh8t6p07008350e01tx2a.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 155
+    },
+    {
+      "case_id": "cju2nd7l7z98o0799gfjvyfmw.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 157
+    },
+    {
+      "case_id": "cju2nfnvxzdkd0878399axlco.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 158
+    },
+    {
+      "case_id": "cju2nguelpmlj0835rojdn097.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 159
+    },
+    {
+      "case_id": "cju2nnqrqzp580855z8mhzgd6.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 160
+    },
+    {
+      "case_id": "cju2np2k9zi3v079992ypxqkn.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 161
+    },
+    {
+      "case_id": "cju2nqapmzvk20801f9us40dx.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 162
+    },
+    {
+      "case_id": "cju2nsmwjlzyl0993jl80chvz.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 163
+    },
+    {
+      "case_id": "cju2ntxtdzlvu0799xl3j9pan.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 164
+    },
+    {
+      "case_id": "cju2nyc5f02m40801ojqbtiea.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 165
+    },
+    {
+      "case_id": "cju2oi8sq0i2y0801mektzvw8.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 166
+    },
+    {
+      "case_id": "cju2okvco06xc0799kxe5n1qh.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 167
+    },
+    {
+      "case_id": "cju2omjpeqj5a0988pjdlb8l1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 168
+    },
+    {
+      "case_id": "cju2oo0wh0bqy0878biujeyhe.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 169
+    },
+    {
+      "case_id": "cju2oq5570avm079959o20op1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 170
+    },
+    {
+      "case_id": "cju2otvvv0l7z0855x7we8cb0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 172
+    },
+    {
+      "case_id": "cju2ouil2mssu0993hvxsed6d.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 173
+    },
+    {
+      "case_id": "cju2p0eveqtdc0835gpi3p93i.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 174
+    },
+    {
+      "case_id": "cju2p4ddkmzxj0993p94o62av.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 175
+    },
+    {
+      "case_id": "cju2p91qir00k08350ddfif0w.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 176
+    },
+    {
+      "case_id": "cju2pag1f0s4r0878h52uq83s.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 177
+    },
+    {
+      "case_id": "cju2phaksnahz0993yxogjcpv.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 178
+    },
+    {
+      "case_id": "cju2pmhtr17a00855cvpelzb0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 181
+    },
+    {
+      "case_id": "cju2qdj95ru8g09886gfi9rsz.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 182
+    },
+    {
+      "case_id": "cju2qfie4rvz508357kad9z5o.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 183
+    },
+    {
+      "case_id": "cju2qh5le1ock0878oahaql7d.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 184
+    },
+    {
+      "case_id": "cju2qn2fzs1vy0988l243cvzy.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 185
+    },
+    {
+      "case_id": "cju2qozsk20cq0855ugrg3cri.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 186
+    },
+    {
+      "case_id": "cju2qqn5ys4uo0988ewrt2ip2.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 187
+    },
+    {
+      "case_id": "cju2qtee81yd708787bsjr75d.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 189
+    },
+    {
+      "case_id": "cju2qu37qobl50993aw7ghcfq.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 190
+    },
+    {
+      "case_id": "cju2qvuj1s9ok0835tp2k4ozh.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 191
+    },
+    {
+      "case_id": "cju2qxxko229x08786gvxxhur.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 192
+    },
+    {
+      "case_id": "cju2qz06823a40878ojcz9ccx.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 193
+    },
+    {
+      "case_id": "cju2r2obh2bjm08553kng0rh7.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 195
+    },
+    {
+      "case_id": "cju2r6mt2om21099352pny5gw.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 196
+    },
+    {
+      "case_id": "cju2r7h21sj9608354gzks3ae.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 197
+    },
+    {
+      "case_id": "cju2r91dg2k090801bh0xzbxk.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 198
+    },
+    {
+      "case_id": "cju2raxlosl630988jdbfy9b0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 199
+    },
+    {
+      "case_id": "cju2rga4psq9n09881z519xx0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 200
+    },
+    {
+      "case_id": "cju2rkjfwoxys0993x768l1j2.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 202
+    },
+    {
+      "case_id": "cju2rlqdnoz9k0993cpjae3x0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 203
+    },
+    {
+      "case_id": "cju2rmd2rsw9g09888hh1efu0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 204
+    },
+    {
+      "case_id": "cju2rnkt22xep0801as160g9t.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 206
+    },
+    {
+      "case_id": "cju2ro5jqsy680988pi6qsujw.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 207
+    },
+    {
+      "case_id": "cju2rpa30t07b0835im0erql0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 208
+    },
+    {
+      "case_id": "cju2rz4k434s70855wwx3ddtx.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 211
+    },
+    {
+      "case_id": "cju2rzpsmtb0f0835jabkbao1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 212
+    },
+    {
+      "case_id": "cju2s16zp317h0799gr67jqc2.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 213
+    },
+    {
+      "case_id": "cju2s2527pfyr0993l3h1149a.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 214
+    },
+    {
+      "case_id": "cju2s9g11pnra0993gn4eh793.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 215
+    },
+    {
+      "case_id": "cju2saez63gxl08559ucjq3kt.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 216
+    },
+    {
+      "case_id": "cju2sggy13na70855tbeoqgha.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 218
+    },
+    {
+      "case_id": "cju2srvy5440s0801y1ba9akr.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 220
+    },
+    {
+      "case_id": "cju2sszfq3uye0878sucelzk2.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 221
+    },
+    {
+      "case_id": "cju2t16vuucaq0835xcpsivn2.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 225
+    },
+    {
+      "case_id": "cju2t2ivz43i10878zeg8r1br.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 226
+    },
+    {
+      "case_id": "cju2t3ibkuecr0835o7si16zv.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 227
+    },
+    {
+      "case_id": "cju2t62nq45jl0799odpufwx6.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 228
+    },
+    {
+      "case_id": "cju2ti1du4idn0878giuozonw.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 230
+    },
+    {
+      "case_id": "cju2tjrog4jy30878pawyazqc.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 231
+    },
+    {
+      "case_id": "cju2tpfa5uyx408359datxqqj.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 233
+    },
+    {
+      "case_id": "cju2trbpkv0c00988hxla5dzz.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 235
+    },
+    {
+      "case_id": "cju2trtjf4qjd0878a2zle9v9.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 236
+    },
+    {
+      "case_id": "cju2tvrvm53ws0801a0jfjdxg.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 237
+    },
+    {
+      "case_id": "cju2txjfzv60w098839dcimys.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 238
+    },
+    {
+      "case_id": "cju2ueb6j5ado0878vf5md13o.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 243
+    },
+    {
+      "case_id": "cju2ulk385h170799rlklxob0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 244
+    },
+    {
+      "case_id": "cju2uokeg5jm20799xwgsyz89.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 245
+    },
+    {
+      "case_id": "cju2upu4evw7g08358guwozxv.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 246
+    },
+    {
+      "case_id": "cju2uy8ox62jo0801g88hh42z.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 249
+    },
+    {
+      "case_id": "cju2uzabhs6er0993x3aaf87p.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 250
+    },
+    {
+      "case_id": "cju2wtwj87kys0855kx6mddzw.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 251
+    },
+    {
+      "case_id": "cju2wve9v7esz0878mxsdcy04.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 252
+    },
+    {
+      "case_id": "cju2wx0gh7fpz0878wwyd9ep8.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 253
+    },
+    {
+      "case_id": "cju2xbk0080y80801eghyddi2.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 258
+    },
+    {
+      "case_id": "cju2xd75m82720801q4s4ik3n.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 259
+    },
+    {
+      "case_id": "cju2xlcqxy9c60988vjacdznb.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 262
+    },
+    {
+      "case_id": "cju2xs6na81t20878pt6nkfip.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 263
+    },
+    {
+      "case_id": "cju2xwm1s84l50799i60mq0pu.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 264
+    },
+    {
+      "case_id": "cju2xyd9vyi7m098831qcucse.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 265
+    },
+    {
+      "case_id": "cju2y0z6g87p10878fpk5d3rq.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 266
+    },
+    {
+      "case_id": "cju2y26c588bo07993ksd8eoz.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 267
+    },
+    {
+      "case_id": "cju2y40d8ulqo0993q0adtgtb.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 268
+    },
+    {
+      "case_id": "cju2y5zas8m7f0801d34g5owq.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 269
+    },
+    {
+      "case_id": "cju2y8s56ymqr083541ggdsml.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 270
+    },
+    {
+      "case_id": "cju2yb31a8e8u0878wdashg7o.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 271
+    },
+    {
+      "case_id": "cju2ycp1u8g2r0799jslnp7cz.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 272
+    },
+    {
+      "case_id": "cju2yg5ht8i4p087800js8hp4.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 273
+    },
+    {
+      "case_id": "cju2yi9tz8vky0801yqip0xyl.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 274
+    },
+    {
+      "case_id": "cju2yljr0yzhw0988ecf271ly.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 275
+    },
+    {
+      "case_id": "cju2yo1j1v0qz09934o0e683p.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 276
+    },
+    {
+      "case_id": "cju2yv4imv6cz099314jveiib.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 278
+    },
+    {
+      "case_id": "cju2yw4s7z7p20988lmf2gdgd.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 279
+    },
+    {
+      "case_id": "cju2yyhsp933j0855hp32e012.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 280
+    },
+    {
+      "case_id": "cju2z9vlp9j0w0801oag91sy9.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 285
+    },
+    {
+      "case_id": "cju2zblxw9848087853csbrx1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 286
+    },
+    {
+      "case_id": "cju2zdhsczmn50988z64qwg2q.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 287
+    },
+    {
+      "case_id": "cju2zdvjn9h7r08553cp4eed5.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 288
+    },
+    {
+      "case_id": "cju2zgbj9zmrw0835nnlzxj4c.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 289
+    },
+    {
+      "case_id": "cju2zjcvj9qma0801dk71hhi0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 291
+    },
+    {
+      "case_id": "cju2zkpdl9h7t0799ix60teqg.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 292
+    },
+    {
+      "case_id": "cju2zo0fwzv580988qlijd2xa.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 294
+    },
+    {
+      "case_id": "cju2zp89k9q1g0855k1x0f1xa.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 295
+    },
+    {
+      "case_id": "cju2zpw4q9vzr0801p0lysjdl.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 296
+    },
+    {
+      "case_id": "cju2zr3c3vwb00993jn06bbaz.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 297
+    },
+    {
+      "case_id": "cju2zrojo9kcd0878ld2epejq.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 298
+    },
+    {
+      "case_id": "cju2zwg05a0oy0801yr73ig7g.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 299
+    },
+    {
+      "case_id": "cju2zxja9w1eh09933609ho9z.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 300
+    },
+    {
+      "case_id": "cju2zy1e49pqk0878t6ncqn12.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 301
+    },
+    {
+      "case_id": "cju300m3s04fg0988uzupuf7z.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 302
+    },
+    {
+      "case_id": "cju302fqq9spc0878rrygyzzz.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 303
+    },
+    {
+      "case_id": "cju303j5r062k098835zxfds5.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 304
+    },
+    {
+      "case_id": "cju306x7w05nb0835cunv799x.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 306
+    },
+    {
+      "case_id": "cju30ajhw09sx0988qyahx9s8.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 307
+    },
+    {
+      "case_id": "cju30bmab08bi0835mvlr6e0r.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 308
+    },
+    {
+      "case_id": "cju30df2j09dd08351ayx2t6w.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 309
+    },
+    {
+      "case_id": "cju30ftgja7170855xl9bkdm0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 310
+    },
+    {
+      "case_id": "cju30gxjq0djk0988jytm49rs.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 311
+    },
+    {
+      "case_id": "cju30ia8da2bq0799klnehml2.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 312
+    },
+    {
+      "case_id": "cju30j1rgadut0801vuyrsnt8.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 313
+    },
+    {
+      "case_id": "cju30lncba3ny0878jwnous8n.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 315
+    },
+    {
+      "case_id": "cju30qbm1ad3x0855znuhpz9u.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 319
+    },
+    {
+      "case_id": "cju30u1hbakn808019g15nb8b.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 320
+    },
+    {
+      "case_id": "cju30xqmh0ni00835ix3batv1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 321
+    },
+    {
+      "case_id": "cju30ywtc0oar0835bp2en7ec.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 322
+    },
+    {
+      "case_id": "cju310f6val1v0855xo8tc3gu.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 323
+    },
+    {
+      "case_id": "cju31rb7vb6110801p9rhacuw.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 325
+    },
+    {
+      "case_id": "cju31t8xd17bk0835rnb893jk.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 326
+    },
+    {
+      "case_id": "cju31ugmfb3dz0855xtqshki6.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 327
+    },
+    {
+      "case_id": "cju31w6goazci0799n014ly1q.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 328
+    },
+    {
+      "case_id": "cju31y80qbawn0801twwm2l5s.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 329
+    },
+    {
+      "case_id": "cju323ypb1fbb0988gx5rzudb.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 331
+    },
+    {
+      "case_id": "cju324q101fhe08350wae9cif.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 332
+    },
+    {
+      "case_id": "cju3280wv1ir009882jze27tc.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 334
+    },
+    {
+      "case_id": "cju32csyfblyh080170aa3x5p.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 336
+    },
+    {
+      "case_id": "cju32gzs6xo8x0993r8tedbpb.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 338
+    },
+    {
+      "case_id": "cju32jcdabepz0878d0cznmfe.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 339
+    },
+    {
+      "case_id": "cju32l161bi1v07990vm376in.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 340
+    },
+    {
+      "case_id": "cju32phw2bv130801yj7bkouq.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 341
+    },
+    {
+      "case_id": "cju32pzh9bpw10855q4vaxfhe.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 342
+    },
+    {
+      "case_id": "cju32qr9tbvsj08013pkpjenq.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 343
+    },
+    {
+      "case_id": "cju32srle1xfq083575i3fl75.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 344
+    },
+    {
+      "case_id": "cju32upim1z7u0988l883nqp6.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 345
+    },
+    {
+      "case_id": "cju32zhbnc1oy0801iyv1ix6p.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 346
+    },
+    {
+      "case_id": "cju330ofbc2l30801th5g3hw6.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 347
+    },
+    {
+      "case_id": "cju33231uy4gi0993qc7b1jch.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 348
+    },
+    {
+      "case_id": "cju334jzo261t0835yqudnfs1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 349
+    },
+    {
+      "case_id": "cju336l68y7if0993wf092166.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 350
+    },
+    {
+      "case_id": "cju3381d8bz3h07991xtl7ra0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 351
+    },
+    {
+      "case_id": "cju33eqwbcch208012jikwdky.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 353
+    },
+    {
+      "case_id": "cju33jon3ygbj0993pu22a4k6.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 354
+    },
+    {
+      "case_id": "cju33mirdc8mj0799k33wzoes.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 355
+    },
+    {
+      "case_id": "cju33o12x2jm50988944mxq0v.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 356
+    },
+    {
+      "case_id": "cju33qpdvc9g0087825jhf3s9.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 357
+    },
+    {
+      "case_id": "cju33x0f22peh0988g0ln7w5v.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 359
+    },
+    {
+      "case_id": "cju33yemn2qb20988wfjxximx.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 360
+    },
+    {
+      "case_id": "cju33za6l2qy70988jhrlp2ev.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 361
+    },
+    {
+      "case_id": "cju34aozyyy830993bn16u32n.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 362
+    },
+    {
+      "case_id": "cju34fojcctcf0799ebolbvkn.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 366
+    },
+    {
+      "case_id": "cju34m7h536wq0988xz7gx79v.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 368
+    },
+    {
+      "case_id": "cju34ouumcznz07996gg1xq7v.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 370
+    },
+    {
+      "case_id": "cju34sh43d8zm08019xbwhc0o.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 372
+    },
+    {
+      "case_id": "cju34uhepd3dd0799hs8782ad.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 373
+    },
+    {
+      "case_id": "cju34xspwzenf0993cyzajv9n.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 374
+    },
+    {
+      "case_id": "cju34ymm8d6700799uop0cw33.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 375
+    },
+    {
+      "case_id": "cju3518w2d838079939fqztbc.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 377
+    },
+    {
+      "case_id": "cju3521y5d5mq0878t3ezsu4p.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 378
+    },
+    {
+      "case_id": "cju353d1eda8c07992afde611.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 379
+    },
+    {
+      "case_id": "cju35740hzm0g0993zl5ic246.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 380
+    },
+    {
+      "case_id": "cju357rxxdaz30878y2esjpjt.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 381
+    },
+    {
+      "case_id": "cju358pwtdby20878cg7nm0np.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 382
+    },
+    {
+      "case_id": "cju35atpxdjot0855q46aqrd0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 384
+    },
+    {
+      "case_id": "cju35c4wzdhow0799h6eq4sgs.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 385
+    },
+    {
+      "case_id": "cju35fxqyzt5p0993vusm54qz.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 387
+    },
+    {
+      "case_id": "cju35i2e63uxr0835h7zgkg9k.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 388
+    },
+    {
+      "case_id": "cju35k2fr3vc50988c85qkrwg.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 389
+    },
+    {
+      "case_id": "cju35ldepdtlm0801yv79y8vu.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 390
+    },
+    {
+      "case_id": "cju35mdz73x890835eynq1h9v.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 391
+    },
+    {
+      "case_id": "cju35oyvd3y850988km12hdz1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 392
+    },
+    {
+      "case_id": "cju3tsh4lfsok0987w6x3a0v1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 394
+    },
+    {
+      "case_id": "cju3tvffffx5f0818t5ov22al.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 396
+    },
+    {
+      "case_id": "cju3tx1qyg0c907552fglumhc.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 397
+    },
+    {
+      "case_id": "cju3u1c8tfyqx08503iedc3mx.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 398
+    },
+    {
+      "case_id": "cju3u39fog1bo0871lxjrabks.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 399
+    },
+    {
+      "case_id": "cju3u815rg4ek0850vvhtcvcm.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 401
+    },
+    {
+      "case_id": "cju3uhb79gcgr0871orbrbi3x.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 403
+    },
+    {
+      "case_id": "cju3ul8dogf1z09872y2ecowp.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 404
+    },
+    {
+      "case_id": "cju3umoh1geet0817cmpef5am.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 405
+    },
+    {
+      "case_id": "cju3uwz6ogsp10801h2r3bj5l.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 406
+    },
+    {
+      "case_id": "cju3v0fl3gwce0755qkjhzmd4.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 408
+    },
+    {
+      "case_id": "cju3v11mrgwwb0755u242ygye.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 409
+    },
+    {
+      "case_id": "cju3v3ac9gyz30755hfqwyp1i.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 410
+    },
+    {
+      "case_id": "cju3v664kh0px0818y4y7wolf.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 412
+    },
+    {
+      "case_id": "cju3wstckialg0871xs0vevsj.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 414
+    },
+    {
+      "case_id": "cju3x4blzieu30850x10uuvbm.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 416
+    },
+    {
+      "case_id": "cju3x5u2tiihx0818914gzxy1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 417
+    },
+    {
+      "case_id": "cju3x7xsaijq80818f0psavav.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 418
+    },
+    {
+      "case_id": "cju3x9lttikfb0818a0g104zn.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 419
+    },
+    {
+      "case_id": "cju3xeexgii1j0817zs68tb4g.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 420
+    },
+    {
+      "case_id": "cju3xga12iixg0817dijbvjxw.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 421
+    },
+    {
+      "case_id": "cju3xjqtpikx50817tppy6g84.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 424
+    },
+    {
+      "case_id": "cju3xl264ingx0850rcf0rshj.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 425
+    },
+    {
+      "case_id": "cju3xtufwiv9c0818djsc4cqd.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 426
+    },
+    {
+      "case_id": "cju3xuj20ivgp0818mij8bjrd.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 427
+    },
+    {
+      "case_id": "cju3xvoo2iqlc0817eku2r3wl.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 428
+    },
+    {
+      "case_id": "cju3xwpgviwlx0871rwm15q7v.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 429
+    },
+    {
+      "case_id": "cju3y54kwj3nr0801biidlb4e.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 433
+    },
+    {
+      "case_id": "cju3y79ofj3va0871uqfb1mzo.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 434
+    },
+    {
+      "case_id": "cju3ya7goj6at0818v2l5ay7f.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 436
+    },
+    {
+      "case_id": "cju3yb47cj1xq0817zfotbni4.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 437
+    },
+    {
+      "case_id": "cju3yht87j83m08507yk1u1fg.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 438
+    },
+    {
+      "case_id": "cju3ykamdj9u208503pygyuc8.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 439
+    },
+    {
+      "case_id": "cju40jl7skiuo0817p0smlgg8.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 440
+    },
+    {
+      "case_id": "cju40poe4kt9s0755f9cnm3h5.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 442
+    },
+    {
+      "case_id": "cju40r6jrksyk0871wg98zgho.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 443
+    },
+    {
+      "case_id": "cju40taxlkrho0987smigg0x0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 445
+    },
+    {
+      "case_id": "cju40u30gkuzc0871rq7t666d.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 446
+    },
+    {
+      "case_id": "cju40w3hbkwpn08015rbs3wko.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 447
+    },
+    {
+      "case_id": "cju40wto5kxwi0755it190f2k.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 448
+    },
+    {
+      "case_id": "cju410dnfl0960755y8lu8d79.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 449
+    },
+    {
+      "case_id": "cju412uwlkva50850d1ps1ww7.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 450
+    },
+    {
+      "case_id": "cju414lf2l1lt0801rl3hjllj.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 451
+    },
+    {
+      "case_id": "cju41p90plcsx08018cnzpndc.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 456
+    },
+    {
+      "case_id": "cju41z76wlgbz0801qdetlvby.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 459
+    },
+    {
+      "case_id": "cju422cm8lfxn0818ojicxejb.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 460
+    },
+    {
+      "case_id": "cju42nm68lpyo0818xvvqmupq.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 467
+    },
+    {
+      "case_id": "cju42py9mlqyd0818u3d1d7ga.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 468
+    },
+    {
+      "case_id": "cju42qet0lsq90871e50xbnuv.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 469
+    },
+    {
+      "case_id": "cju42romflni20817etb9a0fl.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 470
+    },
+    {
+      "case_id": "cju42wamblrqn098798r2yyok.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 473
+    },
+    {
+      "case_id": "cju430pm2lz0y0755jkhcc3d1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 475
+    },
+    {
+      "case_id": "cju439oazm2fu0871ma0vvrft.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 476
+    },
+    {
+      "case_id": "cju43c92lm5cj0755lorsorfg.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 478
+    },
+    {
+      "case_id": "cju43eigtm6ev0801mv0m96t1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 479
+    },
+    {
+      "case_id": "cju43gfosm63n08714rpih8pe.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 480
+    },
+    {
+      "case_id": "cju43in5fm22c08175rxziqrk.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 482
+    },
+    {
+      "case_id": "cju43jcqim2cp08172dvjvyui.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 483
+    },
+    {
+      "case_id": "cju43kj2pm34f0850l28ahpni.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 484
+    },
+    {
+      "case_id": "cju43lcnum9y10755bjs7z87f.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 485
+    },
+    {
+      "case_id": "cju43mkj9m8wb0871qiadahub.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 486
+    },
+    {
+      "case_id": "cju43o6n7m9nk087191ijwqq9.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 487
+    },
+    {
+      "case_id": "cju45jpvfn6c809873pv1i34s.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 488
+    },
+    {
+      "case_id": "cju45n0oxn5vu08500yfrt9jn.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 490
+    },
+    {
+      "case_id": "cju45pm27n80u08174kyow1gj.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 492
+    },
+    {
+      "case_id": "cju45rj7ln8980850a7821fov.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 494
+    },
+    {
+      "case_id": "cju45t5ddnbio0987qtqzx762.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 495
+    },
+    {
+      "case_id": "cju45ty6zn9oz0850qy4qnck1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 496
+    },
+    {
+      "case_id": "cju45v0pungu40871acnwtmu5.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 497
+    },
+    {
+      "case_id": "cju5b9oyda4yr0850g9viziyv.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 498
+    },
+    {
+      "case_id": "cju5bbtwsa8cl0987wgfsqpao.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 499
+    },
+    {
+      "case_id": "cju5bdwa3aatx0818b79i18zf.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 500
+    },
+    {
+      "case_id": "cju5bf6hxa6m50817rbwettgu.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 501
+    },
+    {
+      "case_id": "cju5bmhdcafs909878qfzrqzi.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 504
+    },
+    {
+      "case_id": "cju5boicjagt20871b1fotkh4.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 505
+    },
+    {
+      "case_id": "cju5buy2bal250818ipl6fqwv.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 506
+    },
+    {
+      "case_id": "cju5bwhapakm90987c1v4z46a.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 507
+    },
+    {
+      "case_id": "cju5c5xc7algd0817pb1ej5yo.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 509
+    },
+    {
+      "case_id": "cju5c7oijaqmq09878qwgqv8n.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 510
+    },
+    {
+      "case_id": "cju5ca9hcatkc0801jzwe7tfx.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 511
+    },
+    {
+      "case_id": "cju5ccpvqash50850kb4bs22k.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 512
+    },
+    {
+      "case_id": "cju5cetivauok0987ok3e5bre.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 513
+    },
+    {
+      "case_id": "cju5chrxxawka0871qcj171yz.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 514
+    },
+    {
+      "case_id": "cju5cjh3xattc0817j2vbulzi.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 515
+    },
+    {
+      "case_id": "cju5cky5xb0ay0801oxet697t.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 516
+    },
+    {
+      "case_id": "cju5cu8qkb84x08186jwo8yin.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 518
+    },
+    {
+      "case_id": "cju5ekty5ckzf07550c9u3ckk.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 521
+    },
+    {
+      "case_id": "cju5eq8c8ck690850vix98hv3.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 523
+    },
+    {
+      "case_id": "cju5es375cnzy0801nkq35ffs.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 524
+    },
+    {
+      "case_id": "cju5ew4h9cqaf0818rrczkmqh.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 525
+    },
+    {
+      "case_id": "cju5f26ebcuai0818xlwh6116.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 528
+    },
+    {
+      "case_id": "cju5f8hxdcxxn08188obby0ea.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 529
+    },
+    {
+      "case_id": "cju5fb86jd1jp0755b1ukbhq5.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 530
+    },
+    {
+      "case_id": "cju5fi0yxd3ei0801v7u0yudn.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 531
+    },
+    {
+      "case_id": "cju5fs6j6d8350801vglraq4u.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 532
+    },
+    {
+      "case_id": "cju5ft6mcd5q40987rhjgbrr6.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 533
+    },
+    {
+      "case_id": "cju5fu081d8gc0818l3yylujk.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 534
+    },
+    {
+      "case_id": "cju5fw37edaae0801vkwvocn7.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 535
+    },
+    {
+      "case_id": "cju5fydrud94708507vo6oy21.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 536
+    },
+    {
+      "case_id": "cju5g163vd6mt0817uccuga6u.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 537
+    },
+    {
+      "case_id": "cju5gucasds9d0801019axylx.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 538
+    },
+    {
+      "case_id": "cju5hjxaae3i40850h5z2laf5.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 541
+    },
+    {
+      "case_id": "cju5hl8nee8a40755fm8qjj0o.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 542
+    },
+    {
+      "case_id": "cju5hqz50e7o90850e0prlpa0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 543
+    },
+    {
+      "case_id": "cju5ht88gedbu0755xrcuddcx.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 544
+    },
+    {
+      "case_id": "cju5huurrecm70801y680y13m.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 545
+    },
+    {
+      "case_id": "cju5hwonqedw10801vsd3w6kk.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 546
+    },
+    {
+      "case_id": "cju5hyi9yegob0755ho3do8en.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 547
+    },
+    {
+      "case_id": "cju5i39mreass0817au8p22zy.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 548
+    },
+    {
+      "case_id": "cju5jx7jzf7c90871c2i9aiov.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 550
+    },
+    {
+      "case_id": "cju5jz5fff8c50871hbe6108f.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 551
+    },
+    {
+      "case_id": "cju5k3j3uf6de0817hszzfr7n.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 552
+    },
+    {
+      "case_id": "cju5k503sfa5f0871lx0rpu5y.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 553
+    },
+    {
+      "case_id": "cju5klveuff6w0871wbibgh3m.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 555
+    },
+    {
+      "case_id": "cju5nyu31gv8e0871zpk74a2n.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 560
+    },
+    {
+      "case_id": "cju5o1vu9gz8a0818eyy92bns.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 561
+    },
+    {
+      "case_id": "cju5tenjojp1j0755ms4949h2.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 563
+    },
+    {
+      "case_id": "cju5tgbzhjllu08174ca41eus.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 564
+    },
+    {
+      "case_id": "cju5u6wf0kh1t0755bg1ssixv.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 567
+    },
+    {
+      "case_id": "cju5udcufki0s09874ll1dbr5.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 569
+    },
+    {
+      "case_id": "cju5ufn3skquf0818dhapnhba.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 570
+    },
+    {
+      "case_id": "cju5uget8krjy0818kvywd0zu.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 571
+    },
+    {
+      "case_id": "cju5uzmaol56l0817flxh4w9p.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 575
+    },
+    {
+      "case_id": "cju5v8pgplg6k0755rvi2t63h.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 576
+    },
+    {
+      "case_id": "cju5vbo6jldrt0871jf6f1700.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 577
+    },
+    {
+      "case_id": "cju5vcmrqla7i0817x4sp4pqw.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 578
+    },
+    {
+      "case_id": "cju5vi4nxlc530817uoqm2m7a.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 580
+    },
+    {
+      "case_id": "cju5vwbr4lhqn0987a1pji0ux.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 583
+    },
+    {
+      "case_id": "cju5vzjoslpj708186z2fusmz.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 585
+    },
+    {
+      "case_id": "cju5waeduln160817w0agirve.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 587
+    },
+    {
+      "case_id": "cju5wcc90lu020850mjrxppv6.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 588
+    },
+    {
+      "case_id": "cju5wi6bqlxy90755bu227nvb.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 589
+    },
+    {
+      "case_id": "cju5wj0faly5008187n6530af.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 590
+    },
+    {
+      "case_id": "cju5wkonqlrl409877y8zvnub.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 591
+    },
+    {
+      "case_id": "cju5wphwwlu3m0987hh3ltg88.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 594
+    },
+    {
+      "case_id": "cju5wqonpm0e60801z88ewmy1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 595
+    },
+    {
+      "case_id": "cju5wrapcm2290818jsh26ppb.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 596
+    },
+    {
+      "case_id": "cju5wrrs0m2af0818vmnajbtw.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 597
+    },
+    {
+      "case_id": "cju5wuhm1lwm40987vugqn3vv.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 599
+    },
+    {
+      "case_id": "cju5x00l6m5j608503k78ptee.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 600
+    },
+    {
+      "case_id": "cju5x15djm7ae0755h8czf6nt.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 601
+    },
+    {
+      "case_id": "cju5x7iskmad90818frchyfwd.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 603
+    },
+    {
+      "case_id": "cju5xjn5mm78b09871spyqhhr.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 604
+    },
+    {
+      "case_id": "cju5xkwzxmf0z0818gk4xabdm.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 605
+    },
+    {
+      "case_id": "cju5xneamme2p0801qdf7fdwv.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 606
+    },
+    {
+      "case_id": "cju5xq3tdm9fn0987pbedxdg5.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 608
+    },
+    {
+      "case_id": "cju5y7buemcw80987p0r30g9f.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 610
+    },
+    {
+      "case_id": "cju5yeqiwmkgl0801fzv2douc.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 613
+    },
+    {
+      "case_id": "cju5ygh1zmmdi0755uod5e17i.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 614
+    },
+    {
+      "case_id": "cju5yimthmlv80850zhoc90c2.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 616
+    },
+    {
+      "case_id": "cju5ymyd8mmdc0801ry3by1xr.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 618
+    },
+    {
+      "case_id": "cju6ur9l9v9jq0755paud9uka.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 619
+    },
+    {
+      "case_id": "cju6us80mv1b50871ebyq2wxa.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 620
+    },
+    {
+      "case_id": "cju6v1m1xv07w09870ah3njy1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 624
+    },
+    {
+      "case_id": "cju6v3bb2v7xo085090blubyw.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 625
+    },
+    {
+      "case_id": "cju6v4szov55u0871qmqz3v8n.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 626
+    },
+    {
+      "case_id": "cju6v5ilsv8hk0850rb5sgh6o.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 627
+    },
+    {
+      "case_id": "cju6v6g6kvdw007552x6mb0po.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 628
+    },
+    {
+      "case_id": "cju6vgdmivcvb08018fra5lnv.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 629
+    },
+    {
+      "case_id": "cju6vqarjv7yo0987q4b1btk1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 631
+    },
+    {
+      "case_id": "cju6vrs1ov8cr098788h8gs6j.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 632
+    },
+    {
+      "case_id": "cju6vta3kvazg0817qbeppjtm.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 633
+    },
+    {
+      "case_id": "cju6wll7wvo3y08502pagos8m.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 640
+    },
+    {
+      "case_id": "cju6wn57mvooj0850rp78hhy7.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 641
+    },
+    {
+      "case_id": "cju6wt9jvvn500871hjn3t3g0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 642
+    },
+    {
+      "case_id": "cju6x0yqbvxqt0755dhxislgb.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 644
+    },
+    {
+      "case_id": "cju6x35ervu2808015c7eoqe4.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 645
+    },
+    {
+      "case_id": "cju6x4t13vyw60755gtcf9ndu.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 646
+    },
+    {
+      "case_id": "cju6x97w4vwua0850x0997r0a.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 647
+    },
+    {
+      "case_id": "cju6xlygpw7bs0818n691jsq4.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 650
+    },
+    {
+      "case_id": "cju6xmqd9w0250817l5kxfnsk.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 651
+    },
+    {
+      "case_id": "cju6yywx1whbb0871ksgfgf9f.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 654
+    },
+    {
+      "case_id": "cju6z1bzbwfq50817b2alatvr.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 655
+    },
+    {
+      "case_id": "cju6z600qwh4z081700qimgl9.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 657
+    },
+    {
+      "case_id": "cju6z7e4bwgdd0987ogkzq9kt.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 658
+    },
+    {
+      "case_id": "cju6z9a9kwsl007552s49rx6i.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 659
+    },
+    {
+      "case_id": "cju76erapykj30871x5eaxh4q.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 660
+    },
+    {
+      "case_id": "cju76l27oyrw907551ri2a7fl.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 661
+    },
+    {
+      "case_id": "cju76o55nymqd0871h31sph9w.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 663
+    },
+    {
+      "case_id": "cju77196iyshb0850ycbto50a.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 664
+    },
+    {
+      "case_id": "cju773hsyyosz0817pk1e7sjq.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 666
+    },
+    {
+      "case_id": "cju774fmayxif0818u2g79usw.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 667
+    },
+    {
+      "case_id": "cju7787c5yy3l080159mwqsnj.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 668
+    },
+    {
+      "case_id": "cju77afzlz3kp07550x5nafzs.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 669
+    },
+    {
+      "case_id": "cju77b3wyz4160755qis4ljsb.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 670
+    },
+    {
+      "case_id": "cju77bvg0yv4r0987yh60xmjo.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 671
+    },
+    {
+      "case_id": "cju77g99iyxc00817zqi2ppor.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 672
+    },
+    {
+      "case_id": "cju77j66ez52p08019xygi0co.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 674
+    },
+    {
+      "case_id": "cju77q10sz9ug0801449wu1nu.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 676
+    },
+    {
+      "case_id": "cju77re6fz5bb0817vp9redjg.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 677
+    },
+    {
+      "case_id": "cju77t0razbvm080106o56289.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 678
+    },
+    {
+      "case_id": "cju77u1sjz77b0817ft44r3fk.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 679
+    },
+    {
+      "case_id": "cju783tmkzkqu081803g7q5vk.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 681
+    },
+    {
+      "case_id": "cju784jpdzeae0987q5ypq883.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 682
+    },
+    {
+      "case_id": "cju785htizjzo08017tvlhtg4.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 683
+    },
+    {
+      "case_id": "cju787jnjzjuj0871p94nck9g.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 684
+    },
+    {
+      "case_id": "cju7adqyj1jcx08712r1ro5gx.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 685
+    },
+    {
+      "case_id": "cju7ae7bq1f820987toc8si1d.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 686
+    },
+    {
+      "case_id": "cju7aez2x1jtj0871ztezs3oi.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 687
+    },
+    {
+      "case_id": "cju7afqon1ip40850ue2308b6.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 688
+    },
+    {
+      "case_id": "cju7agj961l2r0818z29iq8yn.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 689
+    },
+    {
+      "case_id": "cju7alcgr1lsr0871riqk84z7.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 694
+    },
+    {
+      "case_id": "cju7amjna1ly40871ugiokehb.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 695
+    },
+    {
+      "case_id": "cju7apr0c1qqm0755s7msqot4.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 697
+    },
+    {
+      "case_id": "cju7arvfe1ldu0850erdmphgj.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 699
+    },
+    {
+      "case_id": "cju7avvi51iox0817ym55y6tt.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 701
+    },
+    {
+      "case_id": "cju7azuu31mia0801pf9ib5ed.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 703
+    },
+    {
+      "case_id": "cju7b1ygu1msd0801hywhy0mc.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 705
+    },
+    {
+      "case_id": "cju7b2l561oas0871decgslaf.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 706
+    },
+    {
+      "case_id": "cju7b3f5h1sm40755i572jden.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 707
+    },
+    {
+      "case_id": "cju7b4mtw1n9n080186209f3d.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 708
+    },
+    {
+      "case_id": "cju7b5afm1nfw0801xqm8bf8q.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 709
+    },
+    {
+      "case_id": "cju7bb3ss1uoo0755pmhyco7t.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 711
+    },
+    {
+      "case_id": "cju7bd1qu1mx409877xjxibox.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 713
+    },
+    {
+      "case_id": "cju7bduyq1rjf08719giru9ho.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 714
+    },
+    {
+      "case_id": "cju7bf1lp1shi081835vs84lc.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 715
+    },
+    {
+      "case_id": "cju7bfx651qr80801cs7epotb.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 716
+    },
+    {
+      "case_id": "cju7bmi1v1pnj0987pa52jjok.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 718
+    },
+    {
+      "case_id": "cju7cl8zm1xcu0817ado0jpas.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 719
+    },
+    {
+      "case_id": "cju7cp6dw244p0818gncdol4m.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 720
+    },
+    {
+      "case_id": "cju7crgxa28550755wbsgqkel.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 722
+    },
+    {
+      "case_id": "cju7cufm7298k0755j09uf3of.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 726
+    },
+    {
+      "case_id": "cju7d1tvt25bu08019dvw3uff.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 727
+    },
+    {
+      "case_id": "cju7d2q1k27nf08715zshsckt.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 728
+    },
+    {
+      "case_id": "cju7d4jk723eu0817bqz2n39m.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 730
+    },
+    {
+      "case_id": "cju7d5m0p23kn09871rk7pu3v.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 731
+    },
+    {
+      "case_id": "cju7d7tly27h408016fyp5nr7.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 734
+    },
+    {
+      "case_id": "cju7d8m3b2e210755l8fj1yph.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 735
+    },
+    {
+      "case_id": "cju7da88w2eod0755wejzynvt.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 737
+    },
+    {
+      "case_id": "cju7db7lp2f400755tntd1ohf.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 738
+    },
+    {
+      "case_id": "cju7dbppn28nx085097654msi.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 739
+    },
+    {
+      "case_id": "cju7dda8w2br20818zhsuz8s7.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 740
+    },
+    {
+      "case_id": "cju7deifq2fzn0755lc8idyh8.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 742
+    },
+    {
+      "case_id": "cju7dff9529h208503w60lbil.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 743
+    },
+    {
+      "case_id": "cju7dmlgf2ebw0871ieqas5fh.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 748
+    },
+    {
+      "case_id": "cju7dn24o296i09871qfxb8s2.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 749
+    },
+    {
+      "case_id": "cju7do8c72dbo0801vxfzxdc4.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 750
+    },
+    {
+      "case_id": "cju7dp3dw2k4n0755zhe003ad.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 751
+    },
+    {
+      "case_id": "cju7dqcwi2dz00850gcmr2ert.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 752
+    },
+    {
+      "case_id": "cju7dtb1e2j0t0818deq51ib3.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 755
+    },
+    {
+      "case_id": "cju7dwe282dc309876rco45ts.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 758
+    },
+    {
+      "case_id": "cju7dxffn2eam0817qxosfwch.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 759
+    },
+    {
+      "case_id": "cju7dymur2od30755eg8yv2ht.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 760
+    },
+    {
+      "case_id": "cju7ebe962hr409872ovibahw.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 763
+    },
+    {
+      "case_id": "cju7ecl9i2i060987xawjp4l0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 764
+    },
+    {
+      "case_id": "cju7eea9b2m0z0801ynqv1fqu.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 765
+    },
+    {
+      "case_id": "cju7efffp2ivf0817etg3jehl.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 766
+    },
+    {
+      "case_id": "cju7ehljc2or70871261br8ai.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 767
+    },
+    {
+      "case_id": "cju7emdni2py40871ivhxjtut.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 771
+    },
+    {
+      "case_id": "cju7eotqi2qea0871y8yc7tqh.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 772
+    },
+    {
+      "case_id": "cju7er4kc2opa0801anuxc0eb.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 774
+    },
+    {
+      "case_id": "cju7es23b2vcp0755gpbm9s7v.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 775
+    },
+    {
+      "case_id": "cju7ev2b12owa08500bpfpwyw.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 779
+    },
+    {
+      "case_id": "cju7ez7r22qbc08015xfoz2wb.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 782
+    },
+    {
+      "case_id": "cju7ezs7g2mxm098787atbran.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 783
+    },
+    {
+      "case_id": "cju7f0ec32txj08184asb8w5f.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 784
+    },
+    {
+      "case_id": "cju7f5ghb2r5s0801chwkxxh9.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 786
+    },
+    {
+      "case_id": "cju7f6cqy2ur20818t1saazbm.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 787
+    },
+    {
+      "case_id": "cju7f9umg2olj0987fj5y285w.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 789
+    },
+    {
+      "case_id": "cju7fazv92ywx0755xov2erga.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 790
+    },
+    {
+      "case_id": "cju7fcgbe2z3p07550vaflqdb.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 792
+    },
+    {
+      "case_id": "cju7fd6yt2p740987wkr8exo1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 793
+    },
+    {
+      "case_id": "cju7ff97z2ow40817u2r83my5.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 795
+    },
+    {
+      "case_id": "cju7flevb2wii08188otgs9p2.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 796
+    },
+    {
+      "case_id": "cju7fmvpk2q170987v6i3ola8.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 797
+    },
+    {
+      "case_id": "cju7fnfv02tt90801djnix9m8.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 798
+    },
+    {
+      "case_id": "cju7fob3x301u0755x985pmmq.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 799
+    },
+    {
+      "case_id": "cju7fpfzq2wyf0818xxd1oziv.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 800
+    },
+    {
+      "case_id": "cju7frtqu2xa20818wq8r9fzf.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 802
+    },
+    {
+      "case_id": "cju7g7ba42z310987bqzbi2bq.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 803
+    },
+    {
+      "case_id": "cju83h9ysjwe808716nt35oah.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 804
+    },
+    {
+      "case_id": "cju83kxitjv340987z09m0ezy.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 807
+    },
+    {
+      "case_id": "cju83mki1jv5w0817kubxm31r.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 808
+    },
+    {
+      "case_id": "cju83qd0yjyht0817ktkfl268.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 810
+    },
+    {
+      "case_id": "cju83rcnzkbsj0755x5anfrcg.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 811
+    },
+    {
+      "case_id": "cju83u9ftk3ni0987qnhlcinv.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 813
+    },
+    {
+      "case_id": "cju83wwn1k55e0850kw6i2d81.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 815
+    },
+    {
+      "case_id": "cju8402x1kcy70801t6kz6bdi.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 817
+    },
+    {
+      "case_id": "cju8432cmkgq90871cxe4iptl.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 819
+    },
+    {
+      "case_id": "cju843yjskhq30818qre4rwm2.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 820
+    },
+    {
+      "case_id": "cju849c23kgnk0817cgv2hw1e.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 823
+    },
+    {
+      "case_id": "cju84aoa3ktwn0755pfl4gfwd.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 824
+    },
+    {
+      "case_id": "cju84dsvaklpx098750hp83x4.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 825
+    },
+    {
+      "case_id": "cju84hibuktj80871u519o71q.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 828
+    },
+    {
+      "case_id": "cju84ih17kp5l09876bkooocl.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 829
+    },
+    {
+      "case_id": "cju84kplnl1y30755ropua1b0.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 831
+    },
+    {
+      "case_id": "cju8567gdlcbq0801dwwyo2jt.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 832
+    },
+    {
+      "case_id": "cju857ad0l88m0817qx4cwxnf.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 833
+    },
+    {
+      "case_id": "cju858eswlepn0871pzvdrhj1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 834
+    },
+    {
+      "case_id": "cju85a8h8llwm07559wxg4t5w.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 835
+    },
+    {
+      "case_id": "cju85fc11ljr40818edpb0inh.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 840
+    },
+    {
+      "case_id": "cju85je7vlht70817c9jcjwi4.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 843
+    },
+    {
+      "case_id": "cju85mpuglq8k0818d2it6hzb.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 845
+    },
+    {
+      "case_id": "cju85omszllp30850b6rm9mi3.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 847
+    },
+    {
+      "case_id": "cju85plp7lmkw0850rx42jdpf.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 848
+    },
+    {
+      "case_id": "cju85rkbnlo1c08503uxcpax1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 850
+    },
+    {
+      "case_id": "cju87kbcen2av0987usezo8kn.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 851
+    },
+    {
+      "case_id": "cju87li0zn3yb0817kbwgjiz8.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 852
+    },
+    {
+      "case_id": "cju87mrypnb1e0818scv1mxxg.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 853
+    },
+    {
+      "case_id": "cju87nkyrnb970801q84m47yt.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 854
+    },
+    {
+      "case_id": "cju87ox0kncom0801b98hqnd2.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 855
+    },
+    {
+      "case_id": "cju87q6yoneim0871dl4phvkd.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 856
+    },
+    {
+      "case_id": "cju87tyddnnad0755bj0wxahe.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 858
+    },
+    {
+      "case_id": "cju87vqa0ndwg0850onjdz7ol.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 859
+    },
+    {
+      "case_id": "cju87zv8lni0o0850hbbecbq6.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 862
+    },
+    {
+      "case_id": "cju884985nlmx0817vzpax3y4.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 864
+    },
+    {
+      "case_id": "cju885ikhnmkn09878s2lqtuh.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 865
+    },
+    {
+      "case_id": "cju886ryxnsl50801r93jai7q.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 866
+    },
+    {
+      "case_id": "cju887ftknop008177nnjt46y.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 867
+    },
+    {
+      "case_id": "cju888fr7nveu0818r9uwtiit.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 868
+    },
+    {
+      "case_id": "cju88fpm4o0tl0871w1i6a4ds.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 872
+    },
+    {
+      "case_id": "cju88gx09o2vk0818610zody3.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 873
+    },
+    {
+      "case_id": "cju88itqbny720987hxizbj5y.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 874
+    },
+    {
+      "case_id": "cju88l66no10s0850rsda7ej1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 876
+    },
+    {
+      "case_id": "cju88nroho44508500129f1nh.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 878
+    },
+    {
+      "case_id": "cju88q6h6obpd0871ckmiabbo.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 880
+    },
+    {
+      "case_id": "cju88rl5eo94l0850kf5wtrm1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 881
+    },
+    {
+      "case_id": "cju88t4fvokxf07558ymyh281.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 882
+    },
+    {
+      "case_id": "cju88trl3ogi208716qvti51b.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 883
+    },
+    {
+      "case_id": "cju88v2f9oi8w0871hx9auh01.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 884
+    },
+    {
+      "case_id": "cju88vx2uoocy075531lc63n3.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 885
+    },
+    {
+      "case_id": "cju890guyoiti098753yg6cdu.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 888
+    },
+    {
+      "case_id": "cju8914beokbf0850isxpocrk.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 889
+    },
+    {
+      "case_id": "cju892fesoq2g0801n0e0jyia.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 890
+    },
+    {
+      "case_id": "cju893jmdompz0817xn3g1w4h.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 891
+    },
+    {
+      "case_id": "cju89y9h0puti0818i5yw29e6.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 892
+    },
+    {
+      "case_id": "cju89z6pqpqfx0817mfv8ixjc.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 893
+    },
+    {
+      "case_id": "cju8a2itsq4dv0755ntlovpxe.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 895
+    },
+    {
+      "case_id": "cju8a3nhbpwnb0850d37fo2na.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 896
+    },
+    {
+      "case_id": "cju8a56vxpy780850r45yu4wk.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 897
+    },
+    {
+      "case_id": "cju8abobpqbir08189u01huru.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 899
+    },
+    {
+      "case_id": "cju8adb60qbiu080188mxpf8d.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 900
+    },
+    {
+      "case_id": "cju8aeei7q8k308173n9y4klv.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 901
+    },
+    {
+      "case_id": "cju8aj01yqeqm0850lhdz3xdw.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 902
+    },
+    {
+      "case_id": "cju8amfdtqi4x09871tygrgqe.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 904
+    },
+    {
+      "case_id": "cju8ando2qqdo0818ck7i1be1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 905
+    },
+    {
+      "case_id": "cju8aqq8uqmoq0987hphto9gg.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 907
+    },
+    {
+      "case_id": "cju8ashhnquqr0801rwduzt7d.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 909
+    },
+    {
+      "case_id": "cju8at3s1qqqx0850hcq8nmnq.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 910
+    },
+    {
+      "case_id": "cju8auylgqx0z0871u4o4db7o.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 911
+    },
+    {
+      "case_id": "cju8axq24r4an0755yhv9d4ly.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 913
+    },
+    {
+      "case_id": "cju8ayeq7r1fb0818z1junacy.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 914
+    },
+    {
+      "case_id": "cju8azmhcr66e0755t61atz72.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 915
+    },
+    {
+      "case_id": "cju8b1v3br45u087189kku66u.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 917
+    },
+    {
+      "case_id": "cju8b3ka8r64u0801fh18hk7l.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 919
+    },
+    {
+      "case_id": "cju8b542nr81x0871uxnkm9ih.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 921
+    },
+    {
+      "case_id": "cju8b5p40r2c60987ofa0mu03.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 922
+    },
+    {
+      "case_id": "cju8b6rp0r5st0850184f79xt.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 923
+    },
+    {
+      "case_id": "cju8b8yair65w09878pyqtr96.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 925
+    },
+    {
+      "case_id": "cju8bafgqrf4x0818twisk3ea.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 926
+    },
+    {
+      "case_id": "cju8bff9nrfi10850fmfzbf8v.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 928
+    },
+    {
+      "case_id": "cju8bgdmqrksy0801tozdmraa.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 929
+    },
+    {
+      "case_id": "cju8bh8surexp0987o5pzklk1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 930
+    },
+    {
+      "case_id": "cju8bi8q7rlmn0871abc5ch8k.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 931
+    },
+    {
+      "case_id": "cju8bj2ssrmlm0871gc2ug2rs.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 932
+    },
+    {
+      "case_id": "cju8bm24yrrdp081829mbo8ic.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 935
+    },
+    {
+      "case_id": "cju8bn7m2rmm70817hgxpb1uq.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 936
+    },
+    {
+      "case_id": "cju8bop5jrsid08716i24fqda.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 937
+    },
+    {
+      "case_id": "cju8bpctzrqkr0850zeldv9kt.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 938
+    },
+    {
+      "case_id": "cju8brv16rx7f0818uf5n89pv.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 940
+    },
+    {
+      "case_id": "cju8bssulrrcy0987h1vq5060.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 941
+    },
+    {
+      "case_id": "cju8buos5rz9b08715lfr0f4f.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 942
+    },
+    {
+      "case_id": "cju8bw697rwg308177tg8huas.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 943
+    },
+    {
+      "case_id": "cju8bysfgrzkl081786jwac09.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 944
+    },
+    {
+      "case_id": "cju8bzzy2s66m08016z6mouqt.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 945
+    },
+    {
+      "case_id": "cju8c1a0ws7o208181c6lbsom.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 946
+    },
+    {
+      "case_id": "cju8c2rqzs5t80850d0zky5dy.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 947
+    },
+    {
+      "case_id": "cju8c5mxls96t0850wvkvsity.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 950
+    },
+    {
+      "case_id": "cju8c5zcbsdfz0801o5t6jag1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 951
+    },
+    {
+      "case_id": "cju8c6hnxsdvr0801wn0vrsa6.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 952
+    },
+    {
+      "case_id": "cju8c82iosagu0817l74s4m5g.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 953
+    },
+    {
+      "case_id": "cju8c9akjsdjj0850s67uzlxq.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 954
+    },
+    {
+      "case_id": "cju8cattbsivm0818p446wgel.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 956
+    },
+    {
+      "case_id": "cju8cbsyssiqj0871gr4jedjp.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 957
+    },
+    {
+      "case_id": "cju8cdeazsm8h0801jxifmzur.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 958
+    },
+    {
+      "case_id": "cju8chdlqsu620755azjty1tj.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 961
+    },
+    {
+      "case_id": "cju8chxndsre008015uisl4si.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 962
+    },
+    {
+      "case_id": "cju8cj10qsrau0871o2dr6ai1.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 963
+    },
+    {
+      "case_id": "cju8clorgsuwn08714toqb7v6.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 964
+    },
+    {
+      "case_id": "cju8d2q30tfhs0801n7lx77xl.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 967
+    },
+    {
+      "case_id": "cju8d4jgatgpj0871q2ophhkm.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 968
+    },
+    {
+      "case_id": "cju8djdqztu6408506pzhlo18.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 970
+    },
+    {
+      "case_id": "cju8dm2cau2km0818jsv9eeq2.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 972
+    },
+    {
+      "case_id": "cju8dn0c3u2v50801k8rvq02f.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 973
+    },
+    {
+      "case_id": "cju8dpa89u6l80818dj6lldh9.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 975
+    },
+    {
+      "case_id": "cju8dqkrqu83i0818ev74qpxq.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 976
+    },
+    {
+      "case_id": "cjyzjzssvd8pq0838f4nolj5l.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 977
+    },
+    {
+      "case_id": "cjyzkpsbjdsjq07211dfi4sru.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 980
+    },
+    {
+      "case_id": "cjyzl833ndne80838pzuq6ila.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 981
+    },
+    {
+      "case_id": "cjyzlw7f9faqr070129au64sq.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 982
+    },
+    {
+      "case_id": "cjyztzaqtrv430848l8xgcerw.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 983
+    },
+    {
+      "case_id": "cjyzuio1qgh040763k56deohv.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 987
+    },
+    {
+      "case_id": "cjyzul1qggwwj07216mhiv5sy.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 988
+    },
+    {
+      "case_id": "cjyzurzvohqnr0794es1itzek.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 989
+    },
+    {
+      "case_id": "cjz14qsk2wci60794un9ozwmw.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 990
+    },
+    {
+      "case_id": "ck2395w2mb4vu07480otsu6tw.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 991
+    },
+    {
+      "case_id": "ck2bxknhjvs1x0794iogrq49k.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 993
+    },
+    {
+      "case_id": "ck2bxlujamu330725szlc2jdu.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 994
+    },
+    {
+      "case_id": "ck2bxpfgxu2mk0748gsh7xelu.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 995
+    },
+    {
+      "case_id": "ck2bxqz3evvg20794iiyv5v2m.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 996
+    },
+    {
+      "case_id": "ck2bxskgxxzfv08386xkqtqdy.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 997
+    },
+    {
+      "case_id": "ck2bxw18mmz1k0725litqq2mc.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 998
+    },
+    {
+      "case_id": "ck2da7fwcjfis07218r1rvm95.jpg",
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 999
+    },
+    {
+      "case_id": "1.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 0
+    },
+    {
+      "case_id": "2.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 1
+    },
+    {
+      "case_id": "4.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 3
+    },
+    {
+      "case_id": "6.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 5
+    },
+    {
+      "case_id": "9.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 8
+    },
+    {
+      "case_id": "13.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 12
+    },
+    {
+      "case_id": "15.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 14
+    },
+    {
+      "case_id": "16.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 15
+    },
+    {
+      "case_id": "18.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 17
+    },
+    {
+      "case_id": "19.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 18
+    },
+    {
+      "case_id": "21.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 20
+    },
+    {
+      "case_id": "22.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 21
+    },
+    {
+      "case_id": "27.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 26
+    },
+    {
+      "case_id": "28.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 27
+    },
+    {
+      "case_id": "29.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 28
+    },
+    {
+      "case_id": "30.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 29
+    },
+    {
+      "case_id": "31.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 30
+    },
+    {
+      "case_id": "32.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 31
+    },
+    {
+      "case_id": "33.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 32
+    },
+    {
+      "case_id": "34.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 33
+    },
+    {
+      "case_id": "35.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 34
+    },
+    {
+      "case_id": "36.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 35
+    },
+    {
+      "case_id": "37.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 36
+    },
+    {
+      "case_id": "38.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 37
+    },
+    {
+      "case_id": "39.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 38
+    },
+    {
+      "case_id": "41.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 40
+    },
+    {
+      "case_id": "42.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 41
+    },
+    {
+      "case_id": "43.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 42
+    },
+    {
+      "case_id": "47.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 46
+    },
+    {
+      "case_id": "51.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 50
+    },
+    {
+      "case_id": "52.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 51
+    },
+    {
+      "case_id": "56.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 55
+    },
+    {
+      "case_id": "60.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 59
+    },
+    {
+      "case_id": "62.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 61
+    },
+    {
+      "case_id": "64.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 63
+    },
+    {
+      "case_id": "66.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 65
+    },
+    {
+      "case_id": "67.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 66
+    },
+    {
+      "case_id": "68.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 67
+    },
+    {
+      "case_id": "69.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 68
+    },
+    {
+      "case_id": "71.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 70
+    },
+    {
+      "case_id": "72.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 71
+    },
+    {
+      "case_id": "74.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 73
+    },
+    {
+      "case_id": "75.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 74
+    },
+    {
+      "case_id": "76.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 75
+    },
+    {
+      "case_id": "77.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 76
+    },
+    {
+      "case_id": "78.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 77
+    },
+    {
+      "case_id": "79.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 78
+    },
+    {
+      "case_id": "85.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 84
+    },
+    {
+      "case_id": "86.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 85
+    },
+    {
+      "case_id": "88.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 87
+    },
+    {
+      "case_id": "90.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 89
+    },
+    {
+      "case_id": "96.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 95
+    },
+    {
+      "case_id": "98.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 97
+    },
+    {
+      "case_id": "100.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 99
+    },
+    {
+      "case_id": "103.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 102
+    },
+    {
+      "case_id": "104.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 103
+    },
+    {
+      "case_id": "105.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 104
+    },
+    {
+      "case_id": "107.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 106
+    },
+    {
+      "case_id": "108.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 107
+    },
+    {
+      "case_id": "109.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 108
+    },
+    {
+      "case_id": "110.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 109
+    },
+    {
+      "case_id": "114.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 113
+    },
+    {
+      "case_id": "116.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 115
+    },
+    {
+      "case_id": "117.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 116
+    },
+    {
+      "case_id": "118.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 117
+    },
+    {
+      "case_id": "120.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 119
+    },
+    {
+      "case_id": "122.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 121
+    },
+    {
+      "case_id": "124.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 123
+    },
+    {
+      "case_id": "126.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 125
+    },
+    {
+      "case_id": "131.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 130
+    },
+    {
+      "case_id": "133.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 132
+    },
+    {
+      "case_id": "134.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 133
+    },
+    {
+      "case_id": "136.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 135
+    },
+    {
+      "case_id": "139.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 138
+    },
+    {
+      "case_id": "141.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 140
+    },
+    {
+      "case_id": "145.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 144
+    },
+    {
+      "case_id": "148.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 147
+    },
+    {
+      "case_id": "149.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 148
+    },
+    {
+      "case_id": "151.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 150
+    },
+    {
+      "case_id": "153.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 152
+    },
+    {
+      "case_id": "155.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 154
+    },
+    {
+      "case_id": "157.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 156
+    },
+    {
+      "case_id": "159.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 158
+    },
+    {
+      "case_id": "167.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 166
+    },
+    {
+      "case_id": "168.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 167
+    },
+    {
+      "case_id": "169.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 168
+    },
+    {
+      "case_id": "171.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 170
+    },
+    {
+      "case_id": "173.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 172
+    },
+    {
+      "case_id": "176.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 175
+    },
+    {
+      "case_id": "177.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 176
+    },
+    {
+      "case_id": "178.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 177
+    },
+    {
+      "case_id": "180.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 179
+    },
+    {
+      "case_id": "181.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 180
+    },
+    {
+      "case_id": "184.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 183
+    },
+    {
+      "case_id": "186.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 185
+    },
+    {
+      "case_id": "188.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 187
+    },
+    {
+      "case_id": "190.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 189
+    },
+    {
+      "case_id": "191.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 190
+    },
+    {
+      "case_id": "195.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 194
+    },
+    {
+      "case_id": "197.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 196
+    },
+    {
+      "case_id": "198.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 197
+    },
+    {
+      "case_id": "202.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 201
+    },
+    {
+      "case_id": "205.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 204
+    },
+    {
+      "case_id": "206.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 205
+    },
+    {
+      "case_id": "207.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 206
+    },
+    {
+      "case_id": "208.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 207
+    },
+    {
+      "case_id": "209.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 208
+    },
+    {
+      "case_id": "211.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 210
+    },
+    {
+      "case_id": "212.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 211
+    },
+    {
+      "case_id": "214.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 213
+    },
+    {
+      "case_id": "217.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 216
+    },
+    {
+      "case_id": "219.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 218
+    },
+    {
+      "case_id": "222.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 221
+    },
+    {
+      "case_id": "224.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 223
+    },
+    {
+      "case_id": "227.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 226
+    },
+    {
+      "case_id": "228.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 227
+    },
+    {
+      "case_id": "232.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 231
+    },
+    {
+      "case_id": "233.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 232
+    },
+    {
+      "case_id": "234.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 233
+    },
+    {
+      "case_id": "235.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 234
+    },
+    {
+      "case_id": "236.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 235
+    },
+    {
+      "case_id": "238.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 237
+    },
+    {
+      "case_id": "239.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 238
+    },
+    {
+      "case_id": "240.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 239
+    },
+    {
+      "case_id": "245.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 244
+    },
+    {
+      "case_id": "247.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 246
+    },
+    {
+      "case_id": "248.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 247
+    },
+    {
+      "case_id": "251.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 250
+    },
+    {
+      "case_id": "252.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 251
+    },
+    {
+      "case_id": "254.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 253
+    },
+    {
+      "case_id": "258.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 257
+    },
+    {
+      "case_id": "260.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 259
+    },
+    {
+      "case_id": "263.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 262
+    },
+    {
+      "case_id": "264.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 263
+    },
+    {
+      "case_id": "265.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 264
+    },
+    {
+      "case_id": "266.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 265
+    },
+    {
+      "case_id": "267.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 266
+    },
+    {
+      "case_id": "270.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 269
+    },
+    {
+      "case_id": "272.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 271
+    },
+    {
+      "case_id": "273.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 272
+    },
+    {
+      "case_id": "274.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 273
+    },
+    {
+      "case_id": "275.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 274
+    },
+    {
+      "case_id": "277.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 276
+    },
+    {
+      "case_id": "284.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 283
+    },
+    {
+      "case_id": "286.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 285
+    },
+    {
+      "case_id": "291.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 290
+    },
+    {
+      "case_id": "292.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 291
+    },
+    {
+      "case_id": "293.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 292
+    },
+    {
+      "case_id": "295.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 294
+    },
+    {
+      "case_id": "296.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 295
+    },
+    {
+      "case_id": "299.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 298
+    },
+    {
+      "case_id": "300.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 299
+    },
+    {
+      "case_id": "302.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 301
+    },
+    {
+      "case_id": "303.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 302
+    },
+    {
+      "case_id": "304.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 303
+    },
+    {
+      "case_id": "306.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 305
+    },
+    {
+      "case_id": "307.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 306
+    },
+    {
+      "case_id": "310.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 309
+    },
+    {
+      "case_id": "313.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 312
+    },
+    {
+      "case_id": "315.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 314
+    },
+    {
+      "case_id": "317.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 316
+    },
+    {
+      "case_id": "318.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 317
+    },
+    {
+      "case_id": "320.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 319
+    },
+    {
+      "case_id": "321.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 320
+    },
+    {
+      "case_id": "323.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 322
+    },
+    {
+      "case_id": "326.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 325
+    },
+    {
+      "case_id": "327.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 326
+    },
+    {
+      "case_id": "329.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 328
+    },
+    {
+      "case_id": "336.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 335
+    },
+    {
+      "case_id": "344.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 343
+    },
+    {
+      "case_id": "349.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 348
+    },
+    {
+      "case_id": "350.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 349
+    },
+    {
+      "case_id": "351.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 350
+    },
+    {
+      "case_id": "354.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 353
+    },
+    {
+      "case_id": "355.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 354
+    },
+    {
+      "case_id": "356.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 355
+    },
+    {
+      "case_id": "358.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 357
+    },
+    {
+      "case_id": "359.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 358
+    },
+    {
+      "case_id": "360.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 359
+    },
+    {
+      "case_id": "361.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 360
+    },
+    {
+      "case_id": "362.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 361
+    },
+    {
+      "case_id": "363.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 362
+    },
+    {
+      "case_id": "364.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 363
+    },
+    {
+      "case_id": "365.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 364
+    },
+    {
+      "case_id": "366.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 365
+    },
+    {
+      "case_id": "367.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 366
+    },
+    {
+      "case_id": "368.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 367
+    },
+    {
+      "case_id": "370.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 369
+    },
+    {
+      "case_id": "371.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 370
+    },
+    {
+      "case_id": "372.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 371
+    },
+    {
+      "case_id": "377.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 376
+    },
+    {
+      "case_id": "378.png",
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 377
+    },
+    {
+      "case_id": "2.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 1
+    },
+    {
+      "case_id": "3.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 2
+    },
+    {
+      "case_id": "4.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 3
+    },
+    {
+      "case_id": "6.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 5
+    },
+    {
+      "case_id": "7.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 6
+    },
+    {
+      "case_id": "8.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 7
+    },
+    {
+      "case_id": "14.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 13
+    },
+    {
+      "case_id": "15.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 14
+    },
+    {
+      "case_id": "16.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 15
+    },
+    {
+      "case_id": "19.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 18
+    },
+    {
+      "case_id": "20.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 19
+    },
+    {
+      "case_id": "22.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 21
+    },
+    {
+      "case_id": "23.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 22
+    },
+    {
+      "case_id": "24.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 23
+    },
+    {
+      "case_id": "25.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 24
+    },
+    {
+      "case_id": "28.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 27
+    },
+    {
+      "case_id": "33.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 32
+    },
+    {
+      "case_id": "35.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 34
+    },
+    {
+      "case_id": "36.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 35
+    },
+    {
+      "case_id": "37.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 36
+    },
+    {
+      "case_id": "38.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 37
+    },
+    {
+      "case_id": "40.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 39
+    },
+    {
+      "case_id": "42.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 41
+    },
+    {
+      "case_id": "45.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 44
+    },
+    {
+      "case_id": "47.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 46
+    },
+    {
+      "case_id": "48.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 47
+    },
+    {
+      "case_id": "51.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 50
+    },
+    {
+      "case_id": "52.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 51
+    },
+    {
+      "case_id": "53.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 52
+    },
+    {
+      "case_id": "56.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 55
+    },
+    {
+      "case_id": "58.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 57
+    },
+    {
+      "case_id": "60.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 59
+    },
+    {
+      "case_id": "62.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 61
+    },
+    {
+      "case_id": "63.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 62
+    },
+    {
+      "case_id": "64.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 63
+    },
+    {
+      "case_id": "67.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 66
+    },
+    {
+      "case_id": "69.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 68
+    },
+    {
+      "case_id": "72.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 71
+    },
+    {
+      "case_id": "75.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 74
+    },
+    {
+      "case_id": "76.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 75
+    },
+    {
+      "case_id": "78.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 77
+    },
+    {
+      "case_id": "81.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 80
+    },
+    {
+      "case_id": "82.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 81
+    },
+    {
+      "case_id": "83.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 82
+    },
+    {
+      "case_id": "84.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 83
+    },
+    {
+      "case_id": "85.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 84
+    },
+    {
+      "case_id": "86.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 85
+    },
+    {
+      "case_id": "87.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 86
+    },
+    {
+      "case_id": "88.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 87
+    },
+    {
+      "case_id": "89.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 88
+    },
+    {
+      "case_id": "91.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 90
+    },
+    {
+      "case_id": "92.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 91
+    },
+    {
+      "case_id": "93.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 92
+    },
+    {
+      "case_id": "95.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 94
+    },
+    {
+      "case_id": "97.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 96
+    },
+    {
+      "case_id": "99.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 98
+    },
+    {
+      "case_id": "100.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 99
+    },
+    {
+      "case_id": "101.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 100
+    },
+    {
+      "case_id": "102.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 101
+    },
+    {
+      "case_id": "103.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 102
+    },
+    {
+      "case_id": "104.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 103
+    },
+    {
+      "case_id": "107.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 106
+    },
+    {
+      "case_id": "108.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 107
+    },
+    {
+      "case_id": "110.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 109
+    },
+    {
+      "case_id": "112.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 111
+    },
+    {
+      "case_id": "114.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 113
+    },
+    {
+      "case_id": "115.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 114
+    },
+    {
+      "case_id": "117.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 116
+    },
+    {
+      "case_id": "120.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 119
+    },
+    {
+      "case_id": "121.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 120
+    },
+    {
+      "case_id": "123.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 122
+    },
+    {
+      "case_id": "124.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 123
+    },
+    {
+      "case_id": "127.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 126
+    },
+    {
+      "case_id": "128.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 127
+    },
+    {
+      "case_id": "129.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 128
+    },
+    {
+      "case_id": "131.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 130
+    },
+    {
+      "case_id": "132.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 131
+    },
+    {
+      "case_id": "133.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 132
+    },
+    {
+      "case_id": "135.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 134
+    },
+    {
+      "case_id": "136.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 135
+    },
+    {
+      "case_id": "137.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 136
+    },
+    {
+      "case_id": "139.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 138
+    },
+    {
+      "case_id": "140.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 139
+    },
+    {
+      "case_id": "141.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 140
+    },
+    {
+      "case_id": "142.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 141
+    },
+    {
+      "case_id": "143.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 142
+    },
+    {
+      "case_id": "146.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 145
+    },
+    {
+      "case_id": "147.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 146
+    },
+    {
+      "case_id": "148.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 147
+    },
+    {
+      "case_id": "151.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 150
+    },
+    {
+      "case_id": "153.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 152
+    },
+    {
+      "case_id": "154.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 153
+    },
+    {
+      "case_id": "155.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 154
+    },
+    {
+      "case_id": "157.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 156
+    },
+    {
+      "case_id": "158.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 157
+    },
+    {
+      "case_id": "159.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 158
+    },
+    {
+      "case_id": "160.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 159
+    },
+    {
+      "case_id": "161.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 160
+    },
+    {
+      "case_id": "163.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 162
+    },
+    {
+      "case_id": "164.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 163
+    },
+    {
+      "case_id": "165.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 164
+    },
+    {
+      "case_id": "166.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 165
+    },
+    {
+      "case_id": "167.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 166
+    },
+    {
+      "case_id": "172.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 171
+    },
+    {
+      "case_id": "174.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 173
+    },
+    {
+      "case_id": "175.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 174
+    },
+    {
+      "case_id": "176.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 175
+    },
+    {
+      "case_id": "177.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 176
+    },
+    {
+      "case_id": "178.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 177
+    },
+    {
+      "case_id": "179.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 178
+    },
+    {
+      "case_id": "180.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 179
+    },
+    {
+      "case_id": "181.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 180
+    },
+    {
+      "case_id": "182.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 181
+    },
+    {
+      "case_id": "184.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 183
+    },
+    {
+      "case_id": "185.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 184
+    },
+    {
+      "case_id": "186.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 185
+    },
+    {
+      "case_id": "187.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 186
+    },
+    {
+      "case_id": "188.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 187
+    },
+    {
+      "case_id": "189.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 188
+    },
+    {
+      "case_id": "190.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 189
+    },
+    {
+      "case_id": "194.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 193
+    },
+    {
+      "case_id": "197.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 196
+    },
+    {
+      "case_id": "199.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 198
+    },
+    {
+      "case_id": "200.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 199
+    },
+    {
+      "case_id": "201.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 200
+    },
+    {
+      "case_id": "203.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 202
+    },
+    {
+      "case_id": "204.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 203
+    },
+    {
+      "case_id": "206.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 205
+    },
+    {
+      "case_id": "207.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 206
+    },
+    {
+      "case_id": "208.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 207
+    },
+    {
+      "case_id": "210.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 209
+    },
+    {
+      "case_id": "212.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 211
+    },
+    {
+      "case_id": "215.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 214
+    },
+    {
+      "case_id": "216.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 215
+    },
+    {
+      "case_id": "217.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 216
+    },
+    {
+      "case_id": "219.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 218
+    },
+    {
+      "case_id": "221.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 220
+    },
+    {
+      "case_id": "224.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 223
+    },
+    {
+      "case_id": "226.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 225
+    },
+    {
+      "case_id": "228.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 227
+    },
+    {
+      "case_id": "229.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 228
+    },
+    {
+      "case_id": "230.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 229
+    },
+    {
+      "case_id": "231.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 230
+    },
+    {
+      "case_id": "232.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 231
+    },
+    {
+      "case_id": "234.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 233
+    },
+    {
+      "case_id": "235.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 234
+    },
+    {
+      "case_id": "236.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 235
+    },
+    {
+      "case_id": "238.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 237
+    },
+    {
+      "case_id": "239.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 238
+    },
+    {
+      "case_id": "240.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 239
+    },
+    {
+      "case_id": "241.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 240
+    },
+    {
+      "case_id": "242.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 241
+    },
+    {
+      "case_id": "243.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 242
+    },
+    {
+      "case_id": "245.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 244
+    },
+    {
+      "case_id": "246.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 245
+    },
+    {
+      "case_id": "248.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 247
+    },
+    {
+      "case_id": "254.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 253
+    },
+    {
+      "case_id": "255.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 254
+    },
+    {
+      "case_id": "256.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 255
+    },
+    {
+      "case_id": "257.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 256
+    },
+    {
+      "case_id": "258.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 257
+    },
+    {
+      "case_id": "260.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 259
+    },
+    {
+      "case_id": "261.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 260
+    },
+    {
+      "case_id": "262.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 261
+    },
+    {
+      "case_id": "263.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 262
+    },
+    {
+      "case_id": "264.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 263
+    },
+    {
+      "case_id": "265.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 264
+    },
+    {
+      "case_id": "267.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 266
+    },
+    {
+      "case_id": "269.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 268
+    },
+    {
+      "case_id": "272.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 271
+    },
+    {
+      "case_id": "274.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 273
+    },
+    {
+      "case_id": "275.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 274
+    },
+    {
+      "case_id": "277.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 276
+    },
+    {
+      "case_id": "278.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 277
+    },
+    {
+      "case_id": "279.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 278
+    },
+    {
+      "case_id": "280.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 279
+    },
+    {
+      "case_id": "281.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 280
+    },
+    {
+      "case_id": "283.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 282
+    },
+    {
+      "case_id": "284.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 283
+    },
+    {
+      "case_id": "285.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 284
+    },
+    {
+      "case_id": "286.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 285
+    },
+    {
+      "case_id": "287.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 286
+    },
+    {
+      "case_id": "288.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 287
+    },
+    {
+      "case_id": "289.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 288
+    },
+    {
+      "case_id": "290.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 289
+    },
+    {
+      "case_id": "292.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 291
+    },
+    {
+      "case_id": "293.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 292
+    },
+    {
+      "case_id": "295.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 294
+    },
+    {
+      "case_id": "296.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 295
+    },
+    {
+      "case_id": "297.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 296
+    },
+    {
+      "case_id": "298.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 297
+    },
+    {
+      "case_id": "302.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 301
+    },
+    {
+      "case_id": "305.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 304
+    },
+    {
+      "case_id": "308.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 307
+    },
+    {
+      "case_id": "310.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 309
+    },
+    {
+      "case_id": "311.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 310
+    },
+    {
+      "case_id": "312.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 311
+    },
+    {
+      "case_id": "313.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 312
+    },
+    {
+      "case_id": "315.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 314
+    },
+    {
+      "case_id": "316.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 315
+    },
+    {
+      "case_id": "317.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 316
+    },
+    {
+      "case_id": "319.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 318
+    },
+    {
+      "case_id": "324.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 323
+    },
+    {
+      "case_id": "325.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 324
+    },
+    {
+      "case_id": "326.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 325
+    },
+    {
+      "case_id": "327.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 326
+    },
+    {
+      "case_id": "328.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 327
+    },
+    {
+      "case_id": "329.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 328
+    },
+    {
+      "case_id": "330.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 329
+    },
+    {
+      "case_id": "331.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 330
+    },
+    {
+      "case_id": "333.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 332
+    },
+    {
+      "case_id": "334.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 333
+    },
+    {
+      "case_id": "335.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 334
+    },
+    {
+      "case_id": "337.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 336
+    },
+    {
+      "case_id": "338.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 337
+    },
+    {
+      "case_id": "339.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 338
+    },
+    {
+      "case_id": "340.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 339
+    },
+    {
+      "case_id": "341.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 340
+    },
+    {
+      "case_id": "342.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 341
+    },
+    {
+      "case_id": "343.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 342
+    },
+    {
+      "case_id": "344.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 343
+    },
+    {
+      "case_id": "345.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 344
+    },
+    {
+      "case_id": "348.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 347
+    },
+    {
+      "case_id": "351.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 350
+    },
+    {
+      "case_id": "352.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 351
+    },
+    {
+      "case_id": "353.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 352
+    },
+    {
+      "case_id": "355.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 354
+    },
+    {
+      "case_id": "356.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 355
+    },
+    {
+      "case_id": "360.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 359
+    },
+    {
+      "case_id": "361.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 360
+    },
+    {
+      "case_id": "363.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 362
+    },
+    {
+      "case_id": "364.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 363
+    },
+    {
+      "case_id": "365.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 364
+    },
+    {
+      "case_id": "367.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 366
+    },
+    {
+      "case_id": "368.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 367
+    },
+    {
+      "case_id": "369.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 368
+    },
+    {
+      "case_id": "371.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 370
+    },
+    {
+      "case_id": "372.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 371
+    },
+    {
+      "case_id": "375.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 374
+    },
+    {
+      "case_id": "376.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 375
+    },
+    {
+      "case_id": "377.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 376
+    },
+    {
+      "case_id": "378.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 377
+    },
+    {
+      "case_id": "379.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 378
+    },
+    {
+      "case_id": "382.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 381
+    },
+    {
+      "case_id": "384.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 383
+    },
+    {
+      "case_id": "386.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 385
+    },
+    {
+      "case_id": "389.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 388
+    },
+    {
+      "case_id": "391.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 390
+    },
+    {
+      "case_id": "397.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 396
+    },
+    {
+      "case_id": "398.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 397
+    },
+    {
+      "case_id": "399.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 398
+    },
+    {
+      "case_id": "400.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 399
+    },
+    {
+      "case_id": "401.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 400
+    },
+    {
+      "case_id": "402.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 401
+    },
+    {
+      "case_id": "404.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 403
+    },
+    {
+      "case_id": "405.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 404
+    },
+    {
+      "case_id": "406.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 405
+    },
+    {
+      "case_id": "407.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 406
+    },
+    {
+      "case_id": "408.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 407
+    },
+    {
+      "case_id": "411.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 410
+    },
+    {
+      "case_id": "412.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 411
+    },
+    {
+      "case_id": "416.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 415
+    },
+    {
+      "case_id": "417.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 416
+    },
+    {
+      "case_id": "418.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 417
+    },
+    {
+      "case_id": "421.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 420
+    },
+    {
+      "case_id": "423.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 422
+    },
+    {
+      "case_id": "424.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 423
+    },
+    {
+      "case_id": "425.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 424
+    },
+    {
+      "case_id": "426.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 425
+    },
+    {
+      "case_id": "427.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 426
+    },
+    {
+      "case_id": "428.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 427
+    },
+    {
+      "case_id": "429.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 428
+    },
+    {
+      "case_id": "430.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 429
+    },
+    {
+      "case_id": "433.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 432
+    },
+    {
+      "case_id": "434.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 433
+    },
+    {
+      "case_id": "435.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 434
+    },
+    {
+      "case_id": "436.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 435
+    },
+    {
+      "case_id": "437.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 436
+    },
+    {
+      "case_id": "438.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 437
+    },
+    {
+      "case_id": "440.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 439
+    },
+    {
+      "case_id": "442.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 441
+    },
+    {
+      "case_id": "443.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 442
+    },
+    {
+      "case_id": "445.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 444
+    },
+    {
+      "case_id": "446.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 445
+    },
+    {
+      "case_id": "447.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 446
+    },
+    {
+      "case_id": "449.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 448
+    },
+    {
+      "case_id": "454.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 453
+    },
+    {
+      "case_id": "455.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 454
+    },
+    {
+      "case_id": "456.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 455
+    },
+    {
+      "case_id": "457.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 456
+    },
+    {
+      "case_id": "458.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 457
+    },
+    {
+      "case_id": "459.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 458
+    },
+    {
+      "case_id": "463.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 462
+    },
+    {
+      "case_id": "464.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 463
+    },
+    {
+      "case_id": "465.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 464
+    },
+    {
+      "case_id": "466.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 465
+    },
+    {
+      "case_id": "467.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 466
+    },
+    {
+      "case_id": "468.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 467
+    },
+    {
+      "case_id": "469.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 468
+    },
+    {
+      "case_id": "470.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 469
+    },
+    {
+      "case_id": "473.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 472
+    },
+    {
+      "case_id": "478.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 477
+    },
+    {
+      "case_id": "479.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 478
+    },
+    {
+      "case_id": "480.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 479
+    },
+    {
+      "case_id": "482.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 481
+    },
+    {
+      "case_id": "484.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 483
+    },
+    {
+      "case_id": "485.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 484
+    },
+    {
+      "case_id": "486.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 485
+    },
+    {
+      "case_id": "487.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 486
+    },
+    {
+      "case_id": "488.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 487
+    },
+    {
+      "case_id": "489.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 488
+    },
+    {
+      "case_id": "490.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 489
+    },
+    {
+      "case_id": "491.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 490
+    },
+    {
+      "case_id": "492.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 491
+    },
+    {
+      "case_id": "496.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 495
+    },
+    {
+      "case_id": "499.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 498
+    },
+    {
+      "case_id": "500.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 499
+    },
+    {
+      "case_id": "501.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 500
+    },
+    {
+      "case_id": "502.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 501
+    },
+    {
+      "case_id": "503.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 502
+    },
+    {
+      "case_id": "504.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 503
+    },
+    {
+      "case_id": "505.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 504
+    },
+    {
+      "case_id": "506.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 505
+    },
+    {
+      "case_id": "508.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 507
+    },
+    {
+      "case_id": "509.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 508
+    },
+    {
+      "case_id": "512.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 511
+    },
+    {
+      "case_id": "514.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 513
+    },
+    {
+      "case_id": "516.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 515
+    },
+    {
+      "case_id": "517.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 516
+    },
+    {
+      "case_id": "524.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 523
+    },
+    {
+      "case_id": "525.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 524
+    },
+    {
+      "case_id": "526.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 525
+    },
+    {
+      "case_id": "528.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 527
+    },
+    {
+      "case_id": "529.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 528
+    },
+    {
+      "case_id": "533.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 532
+    },
+    {
+      "case_id": "538.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 537
+    },
+    {
+      "case_id": "539.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 538
+    },
+    {
+      "case_id": "540.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 539
+    },
+    {
+      "case_id": "541.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 540
+    },
+    {
+      "case_id": "544.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 543
+    },
+    {
+      "case_id": "545.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 544
+    },
+    {
+      "case_id": "548.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 547
+    },
+    {
+      "case_id": "549.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 548
+    },
+    {
+      "case_id": "552.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 551
+    },
+    {
+      "case_id": "553.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 552
+    },
+    {
+      "case_id": "554.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 553
+    },
+    {
+      "case_id": "557.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 556
+    },
+    {
+      "case_id": "558.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 557
+    },
+    {
+      "case_id": "559.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 558
+    },
+    {
+      "case_id": "560.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 559
+    },
+    {
+      "case_id": "562.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 561
+    },
+    {
+      "case_id": "565.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 564
+    },
+    {
+      "case_id": "566.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 565
+    },
+    {
+      "case_id": "567.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 566
+    },
+    {
+      "case_id": "569.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 568
+    },
+    {
+      "case_id": "570.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 569
+    },
+    {
+      "case_id": "571.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 570
+    },
+    {
+      "case_id": "575.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 574
+    },
+    {
+      "case_id": "576.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 575
+    },
+    {
+      "case_id": "578.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 577
+    },
+    {
+      "case_id": "581.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 580
+    },
+    {
+      "case_id": "582.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 581
+    },
+    {
+      "case_id": "583.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 582
+    },
+    {
+      "case_id": "585.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 584
+    },
+    {
+      "case_id": "588.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 587
+    },
+    {
+      "case_id": "589.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 588
+    },
+    {
+      "case_id": "593.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 592
+    },
+    {
+      "case_id": "594.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 593
+    },
+    {
+      "case_id": "595.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 594
+    },
+    {
+      "case_id": "598.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 597
+    },
+    {
+      "case_id": "599.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 598
+    },
+    {
+      "case_id": "600.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 599
+    },
+    {
+      "case_id": "601.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 600
+    },
+    {
+      "case_id": "603.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 602
+    },
+    {
+      "case_id": "604.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 603
+    },
+    {
+      "case_id": "606.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 605
+    },
+    {
+      "case_id": "608.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 607
+    },
+    {
+      "case_id": "609.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 608
+    },
+    {
+      "case_id": "611.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 610
+    },
+    {
+      "case_id": "612.png",
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 611
+    }
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "schema": "bdmpq_locked_manifest_v1",
+  "plan_sha256": "5ab9c2fd0933e8670a6bd0748d9ce4036a3de04c40edc9f5c633bfe25dc5d589",
+  "kind": "diagnostic32",
+  "split_seed": 42,
+  "calibration_seed": 50,
+  "domain_counts": {
+    "Kvasir": 11,
+    "ColonDB": 11,
+    "ClinicDB": 10
+  },
+  "case_count": 32,
+  "selection": {
+    "rule": "train_only_seed_plus_500000_balanced_round_robin",
+    "diagnostic_seed": 500050,
+    "domain_counts": {
+      "Kvasir": 11,
+      "ColonDB": 11,
+      "ClinicDB": 10
+    },
+    "bbox_shift": 0
+  },
+  "assertions": {
+    "calibration_overlap_count": 0,
+    "evaluation_overlap_count": 0,
+    "overlap_verified": true
+  },
+  "entries": [
+    {
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 635,
+      "case_id": "cju6vvb8svhed0801jjcquh5e.jpg",
+      "image_path": "images/cju6vvb8svhed0801jjcquh5e.jpg",
+      "order_index": 0
+    },
+    {
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 226,
+      "case_id": "227.png",
+      "image_path": "images/227.png",
+      "order_index": 1
+    },
+    {
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 301,
+      "case_id": "302.png",
+      "image_path": "images/302.png",
+      "order_index": 2
+    },
+    {
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 447,
+      "case_id": "cju40w3hbkwpn08015rbs3wko.jpg",
+      "image_path": "images/cju40w3hbkwpn08015rbs3wko.jpg",
+      "order_index": 3
+    },
+    {
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 340,
+      "case_id": "341.png",
+      "image_path": "images/341.png",
+      "order_index": 4
+    },
+    {
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 41,
+      "case_id": "42.png",
+      "image_path": "images/42.png",
+      "order_index": 5
+    },
+    {
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 486,
+      "case_id": "cju43mkj9m8wb0871qiadahub.jpg",
+      "image_path": "images/cju43mkj9m8wb0871qiadahub.jpg",
+      "order_index": 6
+    },
+    {
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 207,
+      "case_id": "208.png",
+      "image_path": "images/208.png",
+      "order_index": 7
+    },
+    {
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 291,
+      "case_id": "292.png",
+      "image_path": "images/292.png",
+      "order_index": 8
+    },
+    {
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 569,
+      "case_id": "cju5udcufki0s09874ll1dbr5.jpg",
+      "image_path": "images/cju5udcufki0s09874ll1dbr5.jpg",
+      "order_index": 9
+    },
+    {
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 76,
+      "case_id": "77.png",
+      "image_path": "images/77.png",
+      "order_index": 10
+    },
+    {
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 357,
+      "case_id": "358.png",
+      "image_path": "images/358.png",
+      "order_index": 11
+    },
+    {
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 66,
+      "case_id": "cju1cbokpuiw70988j4lq1fpi.jpg",
+      "image_path": "images/cju1cbokpuiw70988j4lq1fpi.jpg",
+      "order_index": 12
+    },
+    {
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 220,
+      "case_id": "221.png",
+      "image_path": "images/221.png",
+      "order_index": 13
+    },
+    {
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 120,
+      "case_id": "121.png",
+      "image_path": "images/121.png",
+      "order_index": 14
+    },
+    {
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 973,
+      "case_id": "cju8dn0c3u2v50801k8rvq02f.jpg",
+      "image_path": "images/cju8dn0c3u2v50801k8rvq02f.jpg",
+      "order_index": 15
+    },
+    {
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 78,
+      "case_id": "79.png",
+      "image_path": "images/79.png",
+      "order_index": 16
+    },
+    {
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 186,
+      "case_id": "187.png",
+      "image_path": "images/187.png",
+      "order_index": 17
+    },
+    {
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 560,
+      "case_id": "cju5nyu31gv8e0871zpk74a2n.jpg",
+      "image_path": "images/cju5nyu31gv8e0871zpk74a2n.jpg",
+      "order_index": 18
+    },
+    {
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 97,
+      "case_id": "98.png",
+      "image_path": "images/98.png",
+      "order_index": 19
+    },
+    {
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 173,
+      "case_id": "174.png",
+      "image_path": "images/174.png",
+      "order_index": 20
+    },
+    {
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 83,
+      "case_id": "cju1dia8hvc6v098827mgffnm.jpg",
+      "image_path": "images/cju1dia8hvc6v098827mgffnm.jpg",
+      "order_index": 21
+    },
+    {
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 165,
+      "case_id": "166.png",
+      "image_path": "images/166.png",
+      "order_index": 22
+    },
+    {
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 204,
+      "case_id": "205.png",
+      "image_path": "images/205.png",
+      "order_index": 23
+    },
+    {
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 344,
+      "case_id": "cju32srle1xfq083575i3fl75.jpg",
+      "image_path": "images/cju32srle1xfq083575i3fl75.jpg",
+      "order_index": 24
+    },
+    {
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 335,
+      "case_id": "336.png",
+      "image_path": "images/336.png",
+      "order_index": 25
+    },
+    {
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 336,
+      "case_id": "337.png",
+      "image_path": "images/337.png",
+      "order_index": 26
+    },
+    {
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 33,
+      "case_id": "cju16whaj0e7n0855q7b6cjkm.jpg",
+      "image_path": "images/cju16whaj0e7n0855q7b6cjkm.jpg",
+      "order_index": 27
+    },
+    {
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 169,
+      "case_id": "170.png",
+      "image_path": "images/170.png",
+      "order_index": 28
+    },
+    {
+      "dataset": "ClinicDB",
+      "dataset_index": 2,
+      "source_index": 109,
+      "case_id": "110.png",
+      "image_path": "images/110.png",
+      "order_index": 29
+    },
+    {
+      "dataset": "Kvasir",
+      "dataset_index": 0,
+      "source_index": 629,
+      "case_id": "cju6vgdmivcvb08018fra5lnv.jpg",
+      "image_path": "images/cju6vgdmivcvb08018fra5lnv.jpg",
+      "order_index": 30
+    },
+    {
+      "dataset": "ColonDB",
+      "dataset_index": 1,
+      "source_index": 285,
+      "case_id": "286.png",
+      "image_path": "images/286.png",
+      "order_index": 31
+    }
+  ],
+  "manifest_sha256": "2cad67ba9f8445777c78ba47f63369e67e9ed089d473cd4ae0093b597157c0ae"
+}
