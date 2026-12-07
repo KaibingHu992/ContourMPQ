@@ -4,24 +4,12 @@ import csv
 
 import numpy as np
 
-from .protocol import DOMAINS, METRICS, SEEDS, case_key, cohort_entries
-
-
-LABELS = {
-    "fp32": "FP32 MedSAM",
-    "uniform": "Uniform W3/A3",
-    "global-mse": "Global-MSE MPQ",
-    "inverse-slope": "Inverse-slope MPQ",
-    "weighted-boundary": "Weighted-Boundary MPQ",
-    "contourmpq": "ContourMPQ",
-}
-FIXED = ("fp32", "uniform")
-COMPARATORS = ("uniform", "global-mse", "inverse-slope", "weighted-boundary")
-EFFECTS = (
-    "dice_gain_pp", "iou_gain", "bf1_gain", "surface_hd95_reduction_px",
-    "assd_reduction_px", "nsd3_gain", "boundary_iou3_gain",
+from .protocol import (
+    COMPARATORS, DOMAINS, EFFECTS, FIXED, LABELS, METRICS, PLOT_METRICS, SEEDS,
+    case_key, cohort_entries,
 )
-PLOT_METRICS = (0, 2, 3)
+
+
 RESAMPLES = 20_000
 RNG_SEED = 42046
 
@@ -123,10 +111,11 @@ def summarize_holdout(scores_dir, output):
                     LABELS[method], label, len(cases), len(SEEDS), *estimates,
                     RESAMPLES, RNG_SEED, *per_draw[:, col],
                 ))
+    global_mse_start = COMPARATORS.index("global-mse") * len(METRICS)
+    dataset_cols = [global_mse_start + metric for metric in PLOT_METRICS]
     dataset_rows = []
     for domain_idx, domain in enumerate(DOMAINS):
-        for metric_idx in PLOT_METRICS:
-            col = len(METRICS) + metric_idx  # Global-MSE is the second comparator.
+        for metric_idx, col in zip(PLOT_METRICS, dataset_cols):
             dataset_rows.append((
                 domain, len(positions[domain_idx]), len(SEEDS), EFFECTS[metric_idx],
                 per_domain[:, domain_idx, col].mean(), *domain_ci[:, domain_idx, col],
@@ -144,6 +133,15 @@ def summarize_holdout(scores_dir, output):
     write_csv(output / "dataset-holdout-effects.csv",
               ("dataset", "cases", "calibration_draws", "effect", "mean", "ci_low", "ci_high",
                "resamples", "rng_seed"), dataset_rows)
+    write_csv(
+        output / "dataset-holdout-draws.csv",
+        ("dataset", "seed", *(EFFECTS[metric] for metric in PLOT_METRICS)),
+        (
+            (domain, seed, *per_domain[draw_idx, domain_idx, dataset_cols])
+            for domain_idx, domain in enumerate(DOMAINS)
+            for draw_idx, seed in enumerate(SEEDS)
+        ),
+    )
     write_csv(output / "appendix-holdout-intervals.csv",
               ("comparator", "effect", "mean", "ci_low", "ci_high", "cases", "calibration_draws",
                "resamples", "rng_seed"), appendix_rows)

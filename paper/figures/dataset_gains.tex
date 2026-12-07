@@ -1,0 +1,34 @@
+% Compile from the source root: pdflatex -output-directory=outputs dataset_gains.tex
+\documentclass[tikz,border=0bp]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{pgfplots}
+\usepgfplotslibrary{groupplots}
+\input{effect_plot_style}
+
+\begin{document}
+\begin{tikzpicture}
+  \path[use as bounding box] (0,0) rectangle (410.54bp,75.33bp);
+  \begin{pgfinterruptboundingbox}
+  \begin{scope}[shift={(60.49bp,12bp)}]
+  \begin{groupplot}[
+    group style={group name=effects,group size=3 by 1,horizontal sep=1.05cm},
+    result panels,
+    ymin=-0.48,ymax=2.85,
+    y dir=reverse,
+    ytick={0,1,2}
+  ]
+  \nextgroupplot[dice effects,yticklabels={Kvasir,ColonDB,ClinicDB}]
+  \draweffectpanel{dice}{dataset_holdout}
+
+  \nextgroupplot[bf1 effects,yticklabels={}]
+  \draweffectpanel{bf1}{dataset_holdout}
+
+  \nextgroupplot[hd95 effects,yticklabels={}]
+  \draweffectpanel{shd}{dataset_holdout}
+  \end{groupplot}
+  \end{scope}
+  \effectheadings
+  \end{pgfinterruptboundingbox}
+\end{tikzpicture}
+\end{document}

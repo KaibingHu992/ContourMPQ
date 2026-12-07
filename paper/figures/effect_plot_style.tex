@@ -1,0 +1,59 @@
+% Shared style for the paired effect figures.
+\definecolor{effectblue}{RGB}{33,113,181}
+\definecolor{effectdiamond}{RGB}{0,0,204}
+\definecolor{effectcap}{RGB}{0,0,255}
+\definecolor{drawgray}{RGB}{105,105,105}
+\pgfplotsset{
+  compat=1.18,
+  result panels/.style={
+    anchor=south west,
+    width=96.29bp,
+    height=43.04bp,
+    scale only axis,
+    tick label style={font=\scriptsize},
+    grid=none,
+    axis line style={draw=black!60},
+    tick style={draw=black!60},
+    scaled ticks=false
+  },
+  dice effects/.style={xmin=-1.2,xmax=6.9,xtick={0,2,4,6}},
+  bf1 effects/.style={
+    xmin=-0.018,xmax=0.086,xtick={0,0.02,0.04,0.06,0.08},
+    xticklabel style={/pgf/number format/fixed,/pgf/number format/precision=2}
+  },
+  hd95 effects/.style={xmin=-6.2,xmax=21.4,xtick={-5,0,5,10,15,20}},
+  effect zero/.style={black!45,dashed,no marks,line width=0.4pt,forget plot},
+  effect draw/.style={
+    forget plot,
+    only marks,
+    mark=*,
+    mark size=0.46pt,
+    mark options={draw opacity=0,fill=drawgray,fill opacity=0.64}
+  },
+  effect point/.style={
+    only marks,
+    mark=diamond*,
+    mark size=2.2pt,
+    color=effectblue,
+    mark options={draw=effectblue,fill=effectdiamond},
+    /pgfplots/error bars/error bar style={draw=effectblue,line width=0.7pt},
+    /pgfplots/error bars/error mark options={draw=effectcap,rotate=90,mark size=2pt}
+  }
+}
+
+% The metric values have their original sign. Dice is stored in percentage points.
+\newcommand{\draweffectpanel}[2]{%
+  \addplot[effect zero] coordinates {(0,-1) (0,4)};
+  \addplot[effect draw] table[x=#1,y=#1_position]{figure_data/#2_draws.dat};
+  \addplot[effect point,error bars/.cd,x dir=both,x explicit] table[
+    x=#1,y=row,x error minus=#1_em,x error plus=#1_ep
+  ]{figure_data/#2_effects.dat};%
+}
+
+\newcommand{\effectheadings}{%
+  \begin{scope}[every node/.style={font=\small,inner sep=0,yshift=13bp}]
+    \node at (effects c1r1.north) {(a) Dice gain (pp)};
+    \node at (effects c2r1.north) {(b) Boundary-F1 gain};
+    \node at (effects c3r1.north) {(c) S-HD95 reduction (px)};
+  \end{scope}%
+}

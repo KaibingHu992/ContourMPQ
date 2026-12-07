@@ -1,0 +1,41 @@
+% Compile from the source root: pdflatex -output-directory=outputs paired_effects.tex
+\documentclass[tikz,border=0bp]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext}
+\usepackage{pgfplots}
+\usepgfplotslibrary{groupplots}
+\input{effect_plot_style}
+
+\newcommand{\drawcomparison}[1]{%
+  \draw[black!17,line width=0.35pt]
+    (axis cs:\pgfkeysvalueof{/pgfplots/xmin},2.67) --
+    (axis cs:\pgfkeysvalueof{/pgfplots/xmax},2.67);
+  \draweffectpanel{#1}{paired_holdout}%
+}
+
+\begin{document}
+\begin{tikzpicture}
+  \path[use as bounding box] (0,0) rectangle (410.54bp,74.85bp);
+  \begin{pgfinterruptboundingbox}
+  \begin{scope}[shift={(60.49bp,12bp)}]
+  \begin{groupplot}[
+    group style={group name=effects,group size=3 by 1,horizontal sep=1.05cm},
+    result panels,
+    ymin=-0.48,ymax=3.85,
+    y dir=reverse,
+    ytick={0,1,2,3}
+  ]
+  \nextgroupplot[dice effects,yticklabels={Uniform,Global MSE,Inverse slope,Weighted boundary}]
+  \drawcomparison{dice}
+
+  \nextgroupplot[bf1 effects,yticklabels={}]
+  \drawcomparison{bf1}
+
+  \nextgroupplot[hd95 effects,yticklabels={}]
+  \drawcomparison{shd}
+  \end{groupplot}
+  \end{scope}
+  \effectheadings
+  \end{pgfinterruptboundingbox}
+\end{tikzpicture}
+\end{document}

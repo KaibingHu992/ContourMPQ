@@ -15,6 +15,22 @@ PUBLICATION_COHORT = "holdout1249"
 METHODS = ("contourmpq", "global-mse", "inverse-slope", "weighted-boundary", "uniform")
 
 
+LABELS = {
+    "fp32": "FP32 MedSAM",
+    "uniform": "Uniform W3/A3",
+    "global-mse": "Global-MSE MPQ",
+    "inverse-slope": "Inverse-slope MPQ",
+    "weighted-boundary": "Weighted-Boundary MPQ",
+    "contourmpq": "ContourMPQ",
+}
+FIXED = ("fp32", "uniform")
+COMPARATORS = ("uniform", "global-mse", "inverse-slope", "weighted-boundary")
+EFFECTS = (
+    "dice_gain_pp", "iou_gain", "bf1_gain", "surface_hd95_reduction_px",
+    "assd_reduction_px", "nsd3_gain", "boundary_iou3_gain",
+)
+PLOT_METRICS = (0, 2, 3)
+
 def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 

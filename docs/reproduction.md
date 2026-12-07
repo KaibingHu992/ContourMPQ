@@ -1,6 +1,6 @@
 # Reproduce the matched Polyp experiments
 
-The commands reproduce the AvgW3/A3 accuracy comparison on the three Polyp datasets, using the experiment's locked splits and the MedSAM ViT-B checkpoint. Run them from the repository root. [Dataset layout and split definitions](data.md)
+The commands run the AvgW3/A3 accuracy comparison on the three Polyp datasets, using the locked splits and the MedSAM ViT-B checkpoint. Run them from the repository root. The paper replay can render the released matched Polyp artifacts from aggregate CSVs. [Dataset layout and split definitions](data.md) · [Paper replay](../paper/README.md)
 
 ## Install the environment
 
@@ -50,6 +50,12 @@ python -m contourmpq summarize --scores-dir scores --output recomputed
 ~~~
 
 The summary uses the 1,249-case CSVs for the four MPQ variants across 12 draws and the two fixed references. Means weight the three datasets equally. The paired 95% intervals use 20,000 bootstrap resamples of draws and cases within datasets, with the same sampled draws and cases shared across methods. The published number formats differ across artifacts. [Reference CSVs and figure mapping](../reference/README.md)
+
+Use the generated statistics to render the figures and prepare the LaTeX tables.
+
+~~~bash
+bash scripts/reproduce/paper.sh --stats-dir recomputed --output runs/paper-from-scores
+~~~
 
 ## Verify the code
 

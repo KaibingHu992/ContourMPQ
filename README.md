@@ -6,7 +6,7 @@
 
 Kaibing Hu · Cenwei Zhang · Lei You
 
-[Method](#method) · [Quick start](#quick-start) · [Polyp results](#polyp-results) · [Reproduction guide](docs/reproduction.md)
+[Method](#method) · [Quick start](#quick-start) · [Polyp results](#polyp-results) · [Paper replay](paper/README.md) · [Reproduction guide](docs/reproduction.md)
 
 </div>
 
@@ -53,6 +53,16 @@ ContourMPQ improves over Global-MSE MPQ on the fixed **1,249-case holdout**, wit
 
 The aggregate CSVs cover Tables 2–3 (Polyp), Figures 4–5, and the appendix intervals. [Reference results](reference/README.md)
 
+## Paper replay
+
+Regenerate the Figure 4 and Figure 5 PDFs and the matched Polyp table fragments directly from the released results.
+
+~~~bash
+bash scripts/reproduce/paper.sh --output runs/paper
+~~~
+
+This replay uses Python and pdfLaTeX. The CUDA evaluation and the case-level scoring steps have their own entry points. [Paper artifact guide](paper/README.md) · [Run the matched evaluation](docs/reproduction.md)
+
 ## Repository layout
 
 | Path | Contents |
@@ -62,7 +72,9 @@ The aggregate CSVs cover Tables 2–3 (Polyp), Figures 4–5, and the appendix i
 | [pilot_phase1/](pilot_phase1/) | Polyp data loader and legacy metrics |
 | [segment_anything/](segment_anything/) | Adapted model code used by MedSAM |
 | [manifests/](manifests/) | Locked calibration draws, development split, and fixed holdout |
-| [reference/](reference/) | Aggregate Polyp results and confidence intervals |
+| [reference/](reference/) | Polyp results, confidence intervals, and dataset-level draw effects |
+| [paper/](paper/) | Original PGFPlots templates, strip positions, and replay guide |
+| [scripts/reproduce/](scripts/reproduce/) | Paper replay entry point |
 | [tests/](tests/) | Quantization probe and evaluation regression tests |
 
 ## Citation and attribution
