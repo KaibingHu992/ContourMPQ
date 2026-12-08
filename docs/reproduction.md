@@ -4,7 +4,7 @@ The commands run the AvgW3/A3 accuracy comparison on the three Polyp datasets, u
 
 ## Install the environment
 
-Use Python 3.12 for the released dependencies. Install `.` for paper replay, `'.[analysis]'` for CPU mask scoring and bootstrapping, or `'.[dev]'` for CPU verification. These installs do not pull in PyTorch.
+Use Python 3.12 for the released dependencies. Install `'.[analysis]'` for mask scoring and bootstrapping.
 
 For matched quantization, use Linux and a CUDA-capable NVIDIA GPU. The archived experiments used PyTorch 2.7.1 and torchvision 0.22.1 with CUDA 12.8, plus Brevitas 0.12.0. Install the CUDA wheels before the evaluation extra so pip reuses the CUDA builds. [PyTorch installation instructions](https://pytorch.org/get-started/previous-versions/)
 
@@ -59,18 +59,16 @@ Use the generated statistics to render the figures and prepare the LaTeX tables.
 bash scripts/reproduce/paper.sh --stats-dir recomputed --output runs/paper-from-scores
 ~~~
 
-## Verify the code
+## Tests and source checksums
 
-Run the CPU verification suite from the repository root. The verifier checks release provenance, runs Ruff and pytest, and regenerates the TeX and plot inputs. It needs neither pdfLaTeX nor the datasets and checkpoint.
+Run the unit tests from the repository root.
 
 ~~~bash
 python -m pip install '.[dev]'
-bash scripts/reproduce/verify.sh
+python -m pytest -q
 ~~~
 
-The CPU tests cover mask metric edge cases, paired resampling, invalid score CSVs, source provenance, dry-run commands, and the released paper replay. With the evaluation dependencies installed, the suite also exercises legacy group probes, exact allocation, prediction caching, and cohort selection on synthetic inputs.
-
-The checksum manifest records the archived source revision and the SHA-256 of every released file except the manifest itself. In Git, verification checks the complete release inventory and flags unlisted, changed, or missing files. From an extracted source archive it checks the files listed in the manifest. After editing release files, refresh the manifest from Git and commit it with those changes. [Source checksums](../source-checksums.json)
+After editing release files, refresh the SHA-256 manifest from Git and commit it with those changes. [Source checksums](../source-checksums.json)
 
 ~~~bash
 python -m contourmpq.provenance --refresh

@@ -9,7 +9,8 @@ description = "Reproduction tools for the ContourMPQ MedSAM quantization study"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = []
-license-files = ["THIRD_PARTY_NOTICES.md", "LICENSES/*.txt"]
+license = "Apache-2.0 AND MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "LICENSES/*.txt"]
 
 [project.urls]
 Repository = "https://github.com/KaibingHu992/ContourMPQ"

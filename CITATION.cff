@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite the ContourMPQ preprint."
 title: "ContourMPQ: Boundary-Localized Output Probes for Mixed-Precision Quantization of MedSAM"
 type: software
+license: Apache-2.0
 authors:
   - family-names: Hu
     given-names: Kaibing

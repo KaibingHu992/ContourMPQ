@@ -9,6 +9,8 @@
 **Kaibing Hu** · **Cenwei Zhang** · **Lei You**
 
 ![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache%202.0-blue)](LICENSE)
+[![CI](https://github.com/KaibingHu992/ContourMPQ/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/KaibingHu992/ContourMPQ/actions/workflows/ci.yml)
 [![Preprint link pending](https://img.shields.io/badge/Preprint-link%20pending-lightgrey)](#citation-and-attribution)
 
 [Method](#method) · [Artifact coverage](#artifact-coverage) · [Quick start](#quick-start) · [Polyp results](#polyp-results) · [Reproduction guide](docs/reproduction.md)
@@ -46,20 +48,12 @@ The [paper replay](paper/README.md) uses released aggregate CSVs. The [CUDA repr
 
 ## Quick start
 
-Clone the repository and install the base package with Python 3.12. The base installation has no runtime dependencies. The replay below generates the PGFPlots inputs and table fragments on CPU.
+Use Python 3.12 and `--dry-run` to inspect a single Cal32 command before preparing the CUDA environment and data.
 
 ~~~bash
 git clone https://github.com/KaibingHu992/ContourMPQ.git
 cd ContourMPQ
-python -m pip install .
-
-contourmpq paper --tex-only --output runs/paper-tex
-~~~
-
-Use `--dry-run` to inspect a single Cal32 command before preparing the CUDA environment and data.
-
-~~~bash
-contourmpq run --dry-run \
+python -m contourmpq run --dry-run \
   --method contourmpq --seed 43 --device cuda:0 \
   --data-root data --checkpoint checkpoints/medsam_vit_b.pth \
   --output runs/contourmpq-seed43
@@ -87,14 +81,7 @@ Regenerate the Figure 4 and Figure 5 PDFs and the matched Polyp table fragments 
 bash scripts/reproduce/paper.sh --output runs/paper
 ~~~
 
-PDF rendering uses pdfLaTeX. To run the CPU verification suite, including source checksums and the TeX-only replay, install the development extra.
-
-~~~bash
-python -m pip install '.[dev]'
-bash scripts/reproduce/verify.sh
-~~~
-
-[Paper artifact guide](paper/README.md) · [Run the matched evaluation](docs/reproduction.md)
+PDF rendering uses pdfLaTeX. [Paper artifact guide](paper/README.md) · [Run the matched evaluation](docs/reproduction.md)
 
 ## Repository layout
 
@@ -107,7 +94,7 @@ bash scripts/reproduce/verify.sh
 | [manifests/](manifests/) | Locked calibration draws, development split, and fixed holdout |
 | [reference/](reference/) | Polyp results, confidence intervals, and dataset-level draw effects |
 | [paper/](paper/) | Paper overview, original PGFPlots templates, and replay guide |
-| [scripts/reproduce/](scripts/reproduce/) | Paper replay and CPU verification |
+| [scripts/reproduce/](scripts/reproduce/) | Paper replay |
 | [tests/](tests/) | Metrics, paired statistics, provenance, CLI, paper replay, and quantization regressions |
 
 ## Citation and attribution
@@ -123,4 +110,4 @@ Kaibing Hu, Cenwei Zhang, and Lei You. *ContourMPQ: Boundary-Localized Output Pr
 }
 ~~~
 
-The bundled model code retains its upstream notices and licenses. [Third-party notices](THIRD_PARTY_NOTICES.md)
+ContourMPQ's original code uses the Apache License 2.0. The bundled model code retains its upstream licenses and copyright notices. [Project license](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
