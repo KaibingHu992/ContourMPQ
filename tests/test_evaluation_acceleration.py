@@ -3,9 +3,13 @@ import argparse
 import numpy as np
 import pytest
 
-from pilot_dual.evaluation_acceleration import assert_metric_parity
-from pilot_dual import quant_bl_marginal as quant
-from pilot_dual.quant_protocol import add_quant_protocol_args, resolve_quant_protocol
+pytest.importorskip("torch")
+pytest.importorskip("torchvision")
+pytest.importorskip("timm")
+
+from pilot_dual.evaluation_acceleration import assert_metric_parity  # noqa: E402
+from pilot_dual import quant_bl_marginal as quant  # noqa: E402
+from pilot_dual.quant_protocol import add_quant_protocol_args, resolve_quant_protocol  # noqa: E402
 
 
 def _runtime_args(scope):

@@ -1,0 +1,8 @@
+include .gitignore CITATION.cff THIRD_PARTY_NOTICES.md requirements.txt source-checksums.json
+graft LICENSES
+graft docs
+graft paper
+graft reference
+graft scripts
+graft tests
+global-exclude *.py[cod] .DS_Store

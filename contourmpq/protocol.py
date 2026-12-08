@@ -1,11 +1,29 @@
 """Dataset identities and fixed experimental inputs for the paper."""
 
-from pathlib import Path
 import json
+from importlib import metadata
+from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
-LOCKED = ROOT / "manifests" / "locked"
+CHECKSUM_NAME = "source-checksums.json"
+
+
+def asset_root():
+    if (ROOT / CHECKSUM_NAME).is_file() or (ROOT / ".git").exists():
+        return ROOT
+    try:
+        distribution = metadata.distribution("contourmpq")
+    except metadata.PackageNotFoundError:
+        return ROOT
+    for entry in distribution.files or ():
+        if entry.name == CHECKSUM_NAME:
+            return entry.locate().resolve().parent
+    return ROOT
+
+
+ASSET_ROOT = asset_root()
+LOCKED = ASSET_ROOT / "manifests" / "locked"
 DOMAINS = ("Kvasir", "ColonDB", "ClinicDB")
 FOLDERS = ("Kvasir-SEG", "CVC-ColonDB", "CVC-ClinicDB")
 SEEDS = tuple(range(43, 55))
@@ -31,6 +49,7 @@ EFFECTS = (
 )
 PLOT_METRICS = (0, 2, 3)
 
+
 def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
@@ -48,7 +67,7 @@ def calibration_entries(seed):
 
 
 def cohort_entries(cohort=PUBLICATION_COHORT, seed=43):
-    holdout = read_json(ROOT / "manifests" / "holdout1249.json")["entries"]
+    holdout = read_json(ASSET_ROOT / "manifests" / "holdout1249.json")["entries"]
     if cohort == PUBLICATION_COHORT:
         return holdout
     development = read_json(LOCKED / "evaluation_398.json")["entries"]

@@ -5,10 +5,10 @@ import math
 from shutil import copyfile, which
 import subprocess
 
-from .protocol import COMPARATORS, DOMAINS, EFFECTS, LABELS, METRICS, PLOT_METRICS, ROOT, SEEDS
+from .protocol import ASSET_ROOT, COMPARATORS, DOMAINS, EFFECTS, LABELS, METRICS, PLOT_METRICS, SEEDS
 
 
-TEMPLATES = ROOT / "paper" / "figures"
+TEMPLATES = ASSET_ROOT / "paper" / "figures"
 FIGURES = ("paired_effects", "dataset_gains")
 PLOT_FIELDS = ("dice", "bf1", "shd")
 PLOT_EFFECTS = tuple(EFFECTS[index] for index in PLOT_METRICS)

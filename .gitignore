@@ -14,3 +14,7 @@ recomputed/
 *.npz
 
 .pytest_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/

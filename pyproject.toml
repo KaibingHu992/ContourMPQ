@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contourmpq"
+version = "0.1.0"
+description = "Reproduction tools for the ContourMPQ MedSAM quantization study"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+license-files = ["THIRD_PARTY_NOTICES.md", "LICENSES/*.txt"]
+
+[project.urls]
+Repository = "https://github.com/KaibingHu992/ContourMPQ"
+
+[project.optional-dependencies]
+analysis = [
+    "numpy==1.26.4",
+    "scipy==1.17.1",
+    "scikit-image==0.22.0",
+    "tqdm==4.70.1",
+    "Pillow==13.0.0",
+]
+cuda = [
+    "contourmpq[analysis]",
+    "torch==2.7.1",
+    "torchvision==0.22.1",
+    "brevitas==0.12.0",
+    "timm==0.5.4",
+]
+dev = [
+    "contourmpq[analysis]",
+    "pytest==8.4.2",
+    "ruff>=0.9,<1",
+]
+
+[project.scripts]
+contourmpq = "contourmpq.__main__:main"
+
+[tool.setuptools]
+include-package-data = false
+py-modules = ["quantization"]
+
+[tool.setuptools.packages.find]
+include = ["contourmpq", "pilot_dual", "pilot_phase1", "segment_anything", "segment_anything.*"]
+namespaces = false
+
+[tool.setuptools.data-files]
+"share/contourmpq" = ["source-checksums.json"]
+"share/contourmpq/manifests" = ["manifests/*.json"]
+"share/contourmpq/manifests/locked" = ["manifests/locked/*.json"]
+"share/contourmpq/reference" = ["reference/*.csv"]
+"share/contourmpq/paper/figures" = ["paper/figures/*.tex", "paper/figures/*.csv"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py312"
+include = ["contourmpq/*.py", "tests/*.py"]
+force-exclude = true
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F"]

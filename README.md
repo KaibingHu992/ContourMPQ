@@ -8,27 +8,58 @@
 
 **Kaibing Hu** · **Cenwei Zhang** · **Lei You**
 
-[Method](#method) · [Quick start](#quick-start) · [Polyp results](#polyp-results) · [Paper replay](paper/README.md) · [Reproduction guide](docs/reproduction.md)
+![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB)
+[![Preprint link pending](https://img.shields.io/badge/Preprint-link%20pending-lightgrey)](#citation-and-attribution)
+
+[Method](#method) · [Artifact coverage](#artifact-coverage) · [Quick start](#quick-start) · [Polyp results](#polyp-results) · [Reproduction guide](docs/reproduction.md)
 
 </div>
 
 ## Method
 
-ContourMPQ allocates weight bits across the attention and MLP groups of MedSAM ViT-B. It measures how each candidate quantization action changes the decoder logits near the FP32 mask boundary. It then uses these costs to select an exact parameter-weighted average bit budget.
+ContourMPQ allocates weight bits across the attention and MLP groups of MedSAM ViT-B. It scores each group-bit candidate with the deployment quantizer and uses the resulting costs to select a bit allocation.
 
 ![Figure 1 from the ContourMPQ preprint](paper/figures/contourmpq-overview.png)
 
+- **Boundary-localized probe.** On each calibration image, measure the isolated probe's squared logit change $(\Delta s_{g,b})^2$ in a radius-2 band around the FP32 prediction. Average over pixels in the band and then over images to get $C_g(b)$. Use the full grid when the band is empty.
+- **Monotone cost envelope.** Use $\overline C_g(b)=\max_{b'\ge b}C_g(b')$ over the candidate bits to correct reversals in the measured cost.
+- **Exact allocation.** Dynamic programming minimizes $\sum_g\overline C_g(b_g)$ subject to $\sum_g p_gb_g=3\sum_g p_g$, where $p_g$ counts the quantized weights in group $g$. Activations use three bits.
+
 The matched AvgW3/A3 study holds the quantizer and calibration data fixed while comparing boundary-localized, global MSE, inverse-slope, and soft boundary-weighted scores. Uniform W3/A3 and FP32 MedSAM provide fixed references.
+
+## Artifact coverage
+
+The [paper replay](paper/README.md) uses released aggregate CSVs. The [CUDA reproduction guide](docs/reproduction.md) takes external data and the MedSAM checkpoint through quantization, mask scoring, and statistical aggregation for the matched Polyp study.
+
+| Paper artifact | Released replay or asset | End-to-end route |
+| --- | --- | --- |
+| Figure 1 · method overview | Original artwork rendered above | Static paper artwork |
+| Figure 2 · probe visualization | Shown in the manuscript | Selected FP32 and probe traces are pending |
+| Figure 3 · qualitative comparison | Shown in the manuscript | Selected case predictions and adapted-baseline inputs are pending |
+| Table 1 · 1,960-case low-bit comparison | Reported in the manuscript | Separate baseline recipes and caches are pending |
+| Table 2 · matched Polyp comparison | LaTeX table from released statistics | Matched CUDA runs, then `score` → `summarize` → `paper` |
+| Table 3 · Polyp block | LaTeX table with all 54 Polyp metric cells | Same matched Polyp pipeline |
+| Table 3 · ISIC block | Reported in the manuscript | Separate ISIC calibration and evaluation workflow is pending |
+| Figures 4–5 · paired effects | Original PGFPlots figures with all 12 draw values | Same matched Polyp pipeline |
+| Appendix · 1,249-case paired intervals | LaTeX table from released statistics | Same matched Polyp pipeline |
+| Appendix · 1,960-case comparisons and radius sensitivity | Reported in the manuscript | The scorer supports the 1,960-case cohort. Separate aggregation and radius study assets are pending. |
 
 ## Quick start
 
-Clone the repository and use Python 3.12 to inspect the command for a single Cal32 draw. The dry run only prints the parameters.
+Clone the repository and install the base package with Python 3.12. The base installation has no runtime dependencies. The replay below generates the PGFPlots inputs and table fragments on CPU.
 
 ~~~bash
 git clone https://github.com/KaibingHu992/ContourMPQ.git
 cd ContourMPQ
+python -m pip install .
 
-python -m contourmpq run --dry-run \
+contourmpq paper --tex-only --output runs/paper-tex
+~~~
+
+Use `--dry-run` to inspect a single Cal32 command before preparing the CUDA environment and data.
+
+~~~bash
+contourmpq run --dry-run \
   --method contourmpq --seed 43 --device cuda:0 \
   --data-root data --checkpoint checkpoints/medsam_vit_b.pth \
   --output runs/contourmpq-seed43
@@ -46,7 +77,7 @@ ContourMPQ improves over Global-MSE MPQ on the fixed **1,249-case holdout**, wit
 | Surface BF1 gain | +0.0227 | [0.0113, 0.0351] |
 | Surface HD95 reduction (px) | 5.16 | [2.19, 8.47] |
 
-The aggregate CSVs cover Tables 2–3 (Polyp), Figures 4–5, and the appendix intervals. [Reference results](reference/README.md)
+These headline results use the fixed holdout shared across draws. The separate full-pool benchmark evaluates 1,960 non-calibration cases for each draw. [Reference results](reference/README.md) · [Split definitions](docs/data.md)
 
 ## Paper replay
 
@@ -56,7 +87,14 @@ Regenerate the Figure 4 and Figure 5 PDFs and the matched Polyp table fragments 
 bash scripts/reproduce/paper.sh --output runs/paper
 ~~~
 
-This replay uses Python and pdfLaTeX. The CUDA evaluation and the case-level scoring steps have their own entry points. [Paper artifact guide](paper/README.md) · [Run the matched evaluation](docs/reproduction.md)
+PDF rendering uses pdfLaTeX. To run the CPU verification suite, including source checksums and the TeX-only replay, install the development extra.
+
+~~~bash
+python -m pip install '.[dev]'
+bash scripts/reproduce/verify.sh
+~~~
+
+[Paper artifact guide](paper/README.md) · [Run the matched evaluation](docs/reproduction.md)
 
 ## Repository layout
 
@@ -69,11 +107,20 @@ This replay uses Python and pdfLaTeX. The CUDA evaluation and the case-level sco
 | [manifests/](manifests/) | Locked calibration draws, development split, and fixed holdout |
 | [reference/](reference/) | Polyp results, confidence intervals, and dataset-level draw effects |
 | [paper/](paper/) | Paper overview, original PGFPlots templates, and replay guide |
-| [scripts/reproduce/](scripts/reproduce/) | Paper replay entry point |
-| [tests/](tests/) | Quantization probe and evaluation regression tests |
+| [scripts/reproduce/](scripts/reproduce/) | Paper replay and CPU verification |
+| [tests/](tests/) | Metrics, paired statistics, provenance, CLI, paper replay, and quantization regressions |
 
 ## Citation and attribution
 
-Kaibing Hu, Cenwei Zhang, and Lei You. *ContourMPQ: Boundary-Localized Output Probes for Mixed-Precision Quantization of MedSAM*. [Citation metadata](CITATION.cff)
+Kaibing Hu, Cenwei Zhang, and Lei You. *ContourMPQ: Boundary-Localized Output Probes for Mixed-Precision Quantization of MedSAM*. The public preprint link will be added here when available. [Citation metadata](CITATION.cff)
+
+~~~bibtex
+@unpublished{hu2026contourmpq,
+  author = {Hu, Kaibing and Zhang, Cenwei and You, Lei},
+  title  = {{ContourMPQ}: Boundary-Localized Output Probes for Mixed-Precision Quantization of {MedSAM}},
+  year   = {2026},
+  note   = {Preprint}
+}
+~~~
 
 The bundled model code retains its upstream notices and licenses. [Third-party notices](THIRD_PARTY_NOTICES.md)

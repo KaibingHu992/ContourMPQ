@@ -10,6 +10,7 @@ import subprocess
 import sys
 
 from .protocol import (
+    ASSET_ROOT,
     CHECKPOINT_SHA256,
     DOMAINS,
     LOCKED,
@@ -156,7 +157,7 @@ def paper(args):
     return 0
 
 
-def main():
+def main(argv=None):
     parser = argparse.ArgumentParser(description="Reproduce the ContourMPQ Polyp results.")
     commands = parser.add_subparsers(dest="command", required=True)
 
@@ -184,12 +185,12 @@ def main():
     summary.set_defaults(action=summarize)
 
     replay = commands.add_parser("paper", help="Render the matched Polyp paper figures and tables.")
-    replay.add_argument("--stats-dir", type=absolute_path, default=ROOT / "reference")
+    replay.add_argument("--stats-dir", type=absolute_path, default=ASSET_ROOT / "reference")
     replay.add_argument("--output", type=absolute_path, required=True)
     replay.add_argument("--tex-only", action="store_true", help="Write PGFPlots inputs and LaTeX tables.")
     replay.set_defaults(action=paper)
 
-    args = parser.parse_args()
+    args = parser.parse_args(argv)
     try:
         return args.action(args)
     except (OSError, ValueError) as error:

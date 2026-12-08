@@ -16,8 +16,15 @@ RNG_SEED = 42046
 
 def load_scores(path, cases):
     by_case = {}
+    columns = {"dataset", "case_id", *METRICS}
     with path.open(encoding="utf-8", newline="") as stream:
-        for row in csv.DictReader(stream):
+        reader = csv.DictReader(stream)
+        missing = columns.difference(reader.fieldnames or ())
+        if missing:
+            raise ValueError(f"Missing score columns in {path}: {', '.join(sorted(missing))}")
+        for row in reader:
+            if any(row[column] is None for column in columns):
+                raise ValueError(f"Incomplete score row at {path}:{reader.line_num}")
             key = case_key(row)
             if key in by_case:
                 raise ValueError(f"Duplicate case {key} in {path}")
@@ -39,15 +46,16 @@ def weights(draws, count):
 def bootstrap(values, positions):
     """Resample calibration draws and cases while keeping all methods paired."""
     rng = np.random.default_rng(RNG_SEED)
+    n_draws, _, n_effects = values.shape
     samples = []
     for start in range(0, RESAMPLES, 250):
         batch = min(250, RESAMPLES - start)
-        seed_weights = weights(rng.integers(len(SEEDS), size=(batch, len(SEEDS))), len(SEEDS))
+        seed_weights = weights(rng.integers(n_draws, size=(batch, n_draws)), n_draws)
         draws = []
         for index in positions:
             case_weights = weights(rng.integers(len(index), size=(batch, len(index))), len(index))
             selected = values[:, index, :].swapaxes(0, 1).reshape(len(index), -1)
-            per_seed = (case_weights @ selected).reshape(batch, len(SEEDS), values.shape[-1])
+            per_seed = (case_weights @ selected).reshape(batch, n_draws, n_effects)
             draws.append((per_seed * seed_weights[:, :, None]).sum(axis=1))
         samples.append(np.stack(draws, axis=1))
     samples = np.concatenate(samples, axis=0)

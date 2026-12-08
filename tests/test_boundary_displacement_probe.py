@@ -3,11 +3,15 @@ from unittest.mock import patch
 
 import numpy as np
 import pytest
-import torch
-import torch.nn as nn
 
-from pilot_dual import quant_bl_marginal as quant
-from pilot_dual.core_qa import (
+torch = pytest.importorskip("torch")
+pytest.importorskip("torchvision")
+pytest.importorskip("timm")
+pytest.importorskip("brevitas")
+nn = torch.nn
+
+from pilot_dual import quant_bl_marginal as quant  # noqa: E402
+from pilot_dual.core_qa import (  # noqa: E402
     block_weight_parameter_counts,
     weight_only_average_bits,
 )
