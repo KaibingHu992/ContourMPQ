@@ -2,6 +2,8 @@
 
 The commands run the AvgW3/A3 accuracy comparison on the three Polyp datasets, using the locked splits and the MedSAM ViT-B checkpoint. Run them from the repository root. The paper replay can render the released matched Polyp artifacts from aggregate CSVs. [Dataset layout and split definitions](data.md) · [Paper replay](../paper/README.md)
 
+[Algorithm 1 in code](algorithm.md) maps the probes and bit solver to the paper. [Full-pool studies](studies.md) covers ISIC, the contextual baselines and the post-hoc band-radius comparison.
+
 ## Install the environment
 
 Use Python 3.12 for the released dependencies. Install `'.[analysis]'` for mask scoring and bootstrapping.

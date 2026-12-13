@@ -3,6 +3,11 @@
 
 The matched ContourMPQ protocol uses executable group-bit probes with fixed A3
 and dynamic programming for the exact parameter-weighted bit budget.
+
+The paper's Algorithm 1 uses boundary_only_probe, block groups and the DP
+solver. See docs/algorithm.md for the entry points and comparison modes.
+The historical names "fisher_mode", "head_bits" and "neuron_bits" also
+serve other experiments. In this path each block contributes two groups.
 """
 
 import os, sys, json, argparse, random, hashlib, time, re, copy
@@ -26,7 +31,7 @@ from pilot_dual.core_qa import (
     validate_controlled_fisher,
     weight_only_average_bits,
 )
-from pilot_dual.bdmpq_manifests import verify_locked_runtime
+from pilot_dual.bdmpq_manifests import verify_paper_draw
 
 METRIC_KEYS = [
     "dice",
@@ -748,7 +753,12 @@ def compute_linear_cost_tables(model, fisher, bit_options, num_blocks=12):
 
 
 def enforce_nonincreasing_costs(costs):
-    """Make D(low bit) >= D(high bit) along the last axis by a conservative envelope."""
+    """Algorithm 1, line 8, Eq. (6). Compute one suffix maximum per group.
+
+    Columns are increasing weight bits. Scanning right to left raises a
+    low-bit cost if any higher-bit candidate was worse on these images.
+    Keep the raw probe table separately so the envelope is auditable.
+    """
     fixed = np.asarray(costs, dtype=np.float64).copy()
     for bit_idx in range(fixed.shape[-1] - 2, -1, -1):
         fixed[..., bit_idx] = np.maximum(fixed[..., bit_idx], fixed[..., bit_idx + 1])
@@ -1016,6 +1026,8 @@ def dp_block_allocation(
             [int(row["attn_weight_params"]), int(row["mlp_weight_params"])]
         )
     total_params = int(sum(count_vector))
+    # Algorithm 1, line 10, Eq. (7). Divide every count p_g by the same
+    # GCD. This preserves the integer budget and keeps the DP table small.
     scale = count_vector[0]
     for count in count_vector[1:]:
         scale = math.gcd(scale, count)
@@ -1046,7 +1058,9 @@ def dp_block_allocation(
             f"Protected block budget exceeds target: protected_weight={fixed_weight}, budget={budget}"
         )
 
-    # State: used scaled bit-param weight -> (distortion cost, selected bits tuple).
+    # Eq. (7). For each used budget, keep the cheapest prefix of group
+    # choices. Adding b consumes b*p_g/scale and adds the envelope cost.
+    # Tuples break equal-cost ties deterministically in group order.
     dp = {0: (0.0, tuple())}
     for _, _, choices in variable_units:
         nxt = {}
@@ -1065,6 +1079,9 @@ def dp_block_allocation(
         dp = nxt
 
     tolerance = 1e-3
+    # For MedSAM AvgW3 the all-three path is feasible. The tolerance is
+    # smaller than one budget step for these 24 groups. The generic
+    # fallback below marks an unattainable target in the returned record.
     exact_states = [
         item
         for item in dp.items()
@@ -2134,7 +2151,12 @@ def _restore_linear(linear, saved):
 def _make_quantlinear_like(
     linear, weight_bit, activation_bit=None, activation_threshold=None,
 ):
-    """Temporary QuantLinear matching replace_encoder's Brevitas backend."""
+    """Algorithm 1, line 4. Use the final per-tensor Brevitas operators.
+
+    Copy the FP32 parameters before forwarding the calibration images.
+    Only the candidate weight bit varies in ContourMPQ. The deployment
+    activation bit stays at three in both the probe and replace_encoder.
+    """
     import brevitas.nn as qnn
     import brevitas.quant as quant
     if activation_bit is None:
@@ -2162,6 +2184,9 @@ def _swap_block_group_with_quant(
     block, group, bit, activation_bit=None,
     activation_thresholds=None, block_index=None,
 ):
+    # Algorithm 1, lines 2-4 and Appendix D, Quantization and prompts.
+    # Replace both projections of exactly one group. Keep the original
+    # modules so line 6 restores object identity as well as parameters.
     if group == "attn":
         pairs = [(block.attn, "qkv"), (block.attn, "proj")]
     elif group == "mlp":
@@ -2291,7 +2316,12 @@ def _as_nchw(tensor, name):
 
 
 def build_pseudo_boundary_band(fp32_logits, radius=2):
-    """Build the preregistered dilation-XOR-erosion band from s >= 0."""
+    """Algorithm 1, line 1. Build the support of Eq. (5) on decoder logits.
+
+    Threshold at zero, replicate the edges and use a square (2r+1) window.
+    A max pool gives dilation and a negated max pool gives erosion.
+    Their difference selects the two-sided band on the 256 x 256 grid.
+    """
     logits = _as_nchw(fp32_logits, "fp32_logits")
     radius = int(radius)
     if radius < 0:
@@ -2374,6 +2404,12 @@ def per_image_slope_floor(
 
 
 def _boundary_only_cost(fp32_logits, quant_logits, band, return_details=False):
+    """Algorithm 1, line 5, Eq. (5). Average squared logit error per image.
+
+    Normalizing each band independently gives small and large objects
+    equal weight. If the band is empty, use the whole grid for that image.
+    The probe loop takes the outer mean over the calibration set.
+    """
     fp32_logits = _as_nchw(fp32_logits, "fp32_logits")
     quant_logits = _as_nchw(quant_logits, "quant_logits")
     band = _as_nchw(band, "band").bool()
@@ -2532,6 +2568,9 @@ def collect_displacement_probe_cache(
     slope_operator="sobel",
     slope_min=1e-6,
 ):
+    # Algorithm 1, line 1. Use the unmodified prompted decoder once per
+    # image. All candidates share the cached images, boxes, logits and
+    # spatial support. Only the inverse-slope comparator uses the slope.
     if boundary_source not in {"pseudo", "gt"}:
         raise ValueError("boundary_source must be pseudo or gt")
     if slope_operator != "sobel":
@@ -2695,6 +2734,8 @@ def compute_block_displacement_costs(
     probe_restore_records = []
     candidate_fallback_count = 0
 
+    # Algorithm 1, lines 2-7. Interleave attention and MLP within a bit.
+    # Each trial starts from FP32, so loop order does not mix group errors.
     for block_index in range(num_blocks):
         block = model.image_encoder.blocks[block_index]
         for bit_index, weight_bit in enumerate(bit_options):
@@ -2711,11 +2752,13 @@ def compute_block_displacement_costs(
                     values, fallback_count = _compute_displacement_probe_values(
                         model, cache, device, mode
                     )
+                    # Eq. (5), outer average over the cached Cal32 images.
                     destination[block_index, bit_index] = max(
                         0.0, float(np.mean(values) if values else 0.0)
                     )
                     candidate_fallback_count += int(fallback_count)
                 finally:
+                    # Algorithm 1, line 6. Restore even if decoding raises.
                     _restore_swapped_modules(swapped)
                     probe_restore_records.append(
                         _verify_probe_restoration(
@@ -3774,6 +3817,12 @@ def full_finetune_fair(
 
 
 def replace_encoder(model, head_bits, neuron_bits, bit_options, protected, allocation_unit="fine", protected_bit=None, fixed_activation_bit=None):
+    """Algorithm 1, line 11. Install the chosen bits in the image encoder.
+
+    For block allocations, qkv/proj share one width and lin1/lin2 share
+    another. Both pairs keep the same A3 activation operator as the probes.
+    Return the deployed per-projection map for the line 12 record.
+    """
     import brevitas.nn as qnn; import brevitas.quant as quant
     mlp_dim = model.image_encoder.blocks[0].mlp.lin1.weight.shape[0]
     _d = next(model.parameters()).device; bm = {}
@@ -4066,6 +4115,8 @@ def main():
         help="Use the FP32 pseudo mask for the main method or GT only for oracle diagnostics.",
     )
     parser.add_argument("--boundary_band_radius", type=int, default=2)
+    parser.add_argument("--boundary_radius_sensitivity", action="store_true",
+                        help="Appendix D, Table S3. Vary only the Polyp probe radius.")
     parser.add_argument("--slope_floor_quantile", type=float, default=0.05)
     parser.add_argument("--slope_operator", choices=["sobel"], default="sobel")
     parser.add_argument("--slope_min", type=float, default=1e-6)
@@ -4137,6 +4188,18 @@ def main():
         "boundary_only_probe",
         "bl_displacement_probe",
     }
+    if args.boundary_radius_sensitivity:
+        # Appendix D, Table S3 is a separate post-hoc protocol. Never
+        # relax the radius lock for the matched study or ISIC transfer.
+        if (args.fisher_mode != "boundary_only_probe" or args.boundary_source != "pseudo"
+                or args.dataset_names != ["Kvasir", "ColonDB", "ClinicDB"]
+                or args.boundary_band_radius not in (1, 2, 3, 4)
+                or args.calibration_seed not in (43, 44, 45) or args.split_seed != 42
+                or args.cal_sizes != [64, 38, 26] or args.calibration_order != "balanced"
+                or args.cal_bs != 1 or args.eval_scope != "all_non_calibration"
+                or args.eval_exclude_calibration_sizes != [11, 11, 10]
+                or not args.formal_ptq):
+            raise ValueError("Radius sensitivity requires the Table S3 Polyp protocol")
     if args.boundary_band_radius < 0:
         raise ValueError("--boundary_band_radius must be non-negative")
     if not 0.0 <= args.slope_floor_quantile <= 1.0:
@@ -4177,7 +4240,7 @@ def main():
             locked_errors.append("protocol=ptq_only")
         if args.eval_bs != 1:
             locked_errors.append("eval_bs=1")
-        if args.boundary_band_radius != 2:
+        if args.boundary_band_radius != 2 and not args.boundary_radius_sensitivity:
             locked_errors.append("boundary_band_radius=2")
         if abs(float(args.slope_floor_quantile) - 0.05) > 1e-12:
             locked_errors.append("slope_floor_quantile=0.05")
@@ -4347,13 +4410,7 @@ def main():
         and args.bit_options == [2, 3, 4, 5, 6, 7, 8]
     )
     if locked_w3_program:
-        locked_manifest_metadata = verify_locked_runtime(
-            args.data_roots,
-            args.dataset_names,
-            args.split_seed,
-            args.calibration_seed,
-            args.locked_manifest_dir,
-        )
+        locked_manifest_metadata = verify_paper_draw(args)
     set_seed(args.train_seed)
     label_assisted_importance_modes = {
         "bl",
@@ -5315,6 +5372,8 @@ def main():
     print(f"  avg_bits={avg_b:.2f}, effective_params={eff_p:.2f}M")
 
     print("\n[6/7] Replace encoder ...")
+    # Algorithm 1, line 11. Apply all selected bits together only after
+    # probing and allocation. The prompt encoder and decoder stay FP32.
     model, bw_map = replace_encoder(
         model, head_bits, neuron_bits, args.bit_options, args.protected_blocks,
         allocation_unit=args.allocation_unit, protected_bit=args.protected_bit_width,
@@ -5572,6 +5631,8 @@ def main():
             "after": cost_monotonicity_after,
             "enforced": bool(args.enforce_cost_monotonicity),
         },
+        # Algorithm 1, line 12. Preserve raw Eq. (5) and adjusted Eq. (6)
+        # costs alongside the selected group map and realized bit budget.
         "cost_tables_raw": cost_table_payload_raw,
         "cost_tables_monotonic": cost_table_payload,
         "cost_tables": cost_table_payload,
@@ -5631,6 +5692,7 @@ def main():
         "train_seed": args.train_seed,
         "calibration_seed": args.calibration_seed,
         "calibration_order": args.calibration_order,
+        "boundary_radius_sensitivity": args.boundary_radius_sensitivity,
         "locked_manifests": locked_manifest_metadata,
         "calibration_manifest_sha256": (
             locked_manifest_metadata["calibration_manifest_sha256"]

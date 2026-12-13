@@ -44,7 +44,7 @@ from pilot_dual.brevitas_activation_calibration import (
     verify_activation_thresholds_frozen,
 )
 from pilot_dual.brevitas_mse_scale_search import build_image_only_calibration_loader
-from pilot_dual.bdmpq_manifests import verify_locked_runtime
+from pilot_dual.bdmpq_manifests import verify_paper_draw
 
 
 def replace_encoder_uniform(model, weight_bit, activation_bit=None):
@@ -264,15 +264,10 @@ def main():
     if getattr(args, "formal_ptq", False) and args.bit == 3 and activation_bit == 3:
         if args.activation_calibration != "none":
             raise ValueError("Locked Uniform W3A3 requires activation_calibration=none")
-        if args.calibration_order != "balanced" or args.cal_sizes != [64, 38, 26]:
-            raise ValueError("Locked Uniform W3A3 requires balanced 64/38/26 sources")
-        locked_manifest_metadata = verify_locked_runtime(
-            args.data_roots,
-            args.dataset_names,
-            args.split_seed,
-            args.calibration_seed,
-            args.locked_manifest_dir,
-        )
+        sizes = [32] if args.dataset_names == ["ISIC2018"] else [64, 38, 26]
+        if args.calibration_order != "balanced" or args.cal_sizes != sizes:
+            raise ValueError(f"Locked Uniform W3A3 requires balanced {sizes} sources")
+        locked_manifest_metadata = verify_paper_draw(args)
 
     os.makedirs(args.output_dir, exist_ok=True)
     device = torch.device(args.device)

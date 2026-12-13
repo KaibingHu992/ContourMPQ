@@ -278,6 +278,17 @@ def build_locked_manifests(
     }
 
 
+def verify_paper_draw(args):
+    """Algorithm 1 inputs and Appendix D. Check the split before probing."""
+    if args.dataset_names == ["ISIC2018"]:
+        from contourmpq.isic import verify_runtime
+        return verify_runtime(args)
+    return verify_locked_runtime(
+        args.data_roots, args.dataset_names, args.split_seed,
+        args.calibration_seed, args.locked_manifest_dir,
+    )
+
+
 def verify_locked_runtime(
     data_roots,
     dataset_names,

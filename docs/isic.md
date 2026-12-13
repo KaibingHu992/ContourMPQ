@@ -40,4 +40,6 @@ print(sample["image"].shape, sample["mask_256"].shape, sample["bbox"].shape)
 
 Both subsets use `PolypDataset(image_size=1024, bbox_shift=0)`. The loader resizes the RGB image to 1024 × 1024 with cubic interpolation and anti-aliasing, then applies per-image min–max normalization. It thresholds the original mask at values greater than 127, resizes it to 256 × 256 and 1024 × 1024 with nearest-neighbor interpolation, and takes the tight box of the larger mask with zero random shift. An empty mask uses the full image box.
 
-This reproduces the inputs and case selection. The existing `run`, `score` and `summarize` commands implement the Polyp protocol. ISIC model evaluation and the Table 3 Band F1 aggregation are outside this preparation step.
+## Run Table 3
+
+Follow the [ISIC experiment commands](studies.md) for all five quantized methods, FP32 and aggregation. The `run --dataset isic` command rebuilds the verified manifests, runs inference and computes Band F1, Dice and surface HD95. Use `study isic` for the draw means. The separate `score` and `summarize` commands implement the matched Polyp holdout.

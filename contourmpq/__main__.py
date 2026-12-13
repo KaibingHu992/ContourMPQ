@@ -70,23 +70,41 @@ def cuda_device(raw):
 
 
 def run_command(args):
+    # Algorithm 1 inputs. ISIC and Polyp change only the input pool and
+    # split here. The MPQ solver, probe budget and deployment bits stay fixed.
+    isic = args.dataset == "isic"
+    if isic and args.seed not in (43, 44, 45):
+        raise ValueError("Table 3 ISIC uses calibration seeds 43, 44 and 45.")
+    roots = [args.data_root] if isic else data_roots(args.data_root)
+    domains = ["ISIC2018"] if isic else DOMAINS
+    sizes = ["32"] if isic else ["64", "38", "26"]
+    excluded = ["32"] if isic else ["11", "11", "10"]
+    manifests = args.output / "splits" if isic else LOCKED
+    method_flags = list(METHOD_FLAGS[args.method])
+    if args.radius is not None:
+        if isic or args.method != "contourmpq" or args.seed not in (43, 44, 45):
+            raise ValueError("Table S3 needs Polyp ContourMPQ and a seed in 43..45.")
+        method_flags[method_flags.index("--boundary_band_radius") + 1] = str(args.radius)
+        method_flags.append("--boundary_radius_sensitivity")
     uniform = args.method == "uniform"
+    if isic and not uniform:
+        method_flags.extend(["--pi_r", "1"])
     entry = "baseline_uniform_ptq.py" if uniform else "quant_bl_marginal.py"
     flags = () if uniform else MPQ_FLAGS
     return [
         sys.executable, "-u", str(ROOT / "pilot_dual" / entry),
         "--device", args.device,
         "--medsam_ckpt", str(args.checkpoint),
-        "--data_roots", *map(str, data_roots(args.data_root)),
-        "--dataset_names", *DOMAINS,
-        "--cal_sizes", "64", "38", "26",
+        "--data_roots", *map(str, roots),
+        "--dataset_names", *domains,
+        "--cal_sizes", *sizes,
         "--cal_bs", "1", "--recovery_bs", "1", "--ft_bs", "4", "--eval_bs", "1", "--nw", "2",
         "--seed", "42", "--split_seed", "42", "--train_seed", "42",
         "--calibration_seed", str(args.seed), "--calibration_order", "balanced",
         "--protocol", "ptq_only", "--formal_ptq", "--recovery_steps", "0", "--ft_epochs", "0",
-        "--locked_manifest_dir", str(LOCKED),
-        *flags, *METHOD_FLAGS[args.method],
-        "--eval_scope", "all_non_calibration", "--eval_exclude_calibration_sizes", "11", "11", "10",
+        "--locked_manifest_dir", str(manifests),
+        *flags, *method_flags,
+        "--eval_scope", "all_non_calibration", "--eval_exclude_calibration_sizes", *excluded,
         "--eval_metric_workers", "2", "--eval_max_pending_metrics", "4",
         "--eval_prediction_dir", str(args.output / "predictions"),
         "--eval_prediction_key", PREDICTION_KEY,
@@ -129,9 +147,16 @@ def run(args):
         checkpoint_sha256 = hashlib.file_digest(stream, "sha256").hexdigest()
     if checkpoint_sha256 != CHECKPOINT_SHA256:
         raise ValueError("Checkpoint SHA-256 does not match the paper's MedSAM ViT-B weights.")
-    validate_data(args.data_root)
-    args.output.mkdir(parents=True)
-    metadata = {"method": args.method, "seed": args.seed, "prediction_key": PREDICTION_KEY}
+    if args.dataset == "isic":
+        from .isic import prepare
+        prepare(args.data_root, args.output / "splits")
+    else:
+        validate_data(args.data_root)
+        args.output.mkdir(parents=True)
+    metadata = {
+        "method": args.method, "seed": args.seed, "prediction_key": PREDICTION_KEY,
+        "dataset": args.dataset, "sensitivity_radius": args.radius,
+    }
     (args.output / "run.json").write_text(json.dumps(metadata, indent=2) + "\n", encoding="utf-8")
     return subprocess.run(command, cwd=ROOT, check=False).returncode
 
@@ -164,6 +189,16 @@ def prepare_isic(args):
     return 0
 
 
+def study(args):
+    from .studies import summarize_study
+
+    try:
+        summarize_study(args.study, args.runs, args.output)
+    except KeyError as error:
+        raise ValueError(f"Missing study input field: {error}") from error
+    return 0
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description="Reproduce the ContourMPQ experiments.")
     commands = parser.add_subparsers(dest="command", required=True)
@@ -174,6 +209,9 @@ def main(argv=None):
     isic.set_defaults(action=prepare_isic)
 
     runner = commands.add_parser("run", help="Run one method for one calibration draw on CUDA.")
+    runner.add_argument("--dataset", choices=("polyp", "isic"), default="polyp")
+    runner.add_argument("--radius", type=int, choices=(1, 2, 3, 4),
+                        help="Opt into Table S3 on Polyp, separate from the main study.")
     runner.add_argument("--method", choices=METHODS, required=True)
     runner.add_argument("--seed", choices=SEEDS, type=int, required=True, metavar="43..54")
     runner.add_argument("--data-root", type=absolute_path, required=True)
@@ -182,6 +220,12 @@ def main(argv=None):
     runner.add_argument("--output", type=absolute_path, required=True)
     runner.add_argument("--dry-run", action="store_true", help="Print the archived runner command.")
     runner.set_defaults(action=run)
+
+    extra = commands.add_parser("study", help="Aggregate full-pool per-case results with Band F1.")
+    extra.add_argument("study", choices=("isic", "radius", "context"))
+    extra.add_argument("--runs", type=absolute_path, required=True)
+    extra.add_argument("--output", type=absolute_path, required=True)
+    extra.set_defaults(action=study)
 
     scorer = commands.add_parser("score", help="Score saved masks with the paper's surface metrics.")
     scorer.add_argument("--run-dir", type=absolute_path, required=True)

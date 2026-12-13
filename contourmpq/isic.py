@@ -117,6 +117,33 @@ def verified_draw(images, seed):
     return pair
 
 
+def verify_runtime(args):
+    """Table 3 and Appendix D. Bind the runner to the archived ISIC Cal32 draw."""
+    if (
+        len(args.data_roots) != 1 or args.split_seed != SPLIT_SEED
+        or args.cal_sizes != [CALIBRATION] or args.calibration_order != "balanced"
+        or args.cal_bs != 1 or args.eval_bs != 1
+        or args.eval_scope != "all_non_calibration"
+        or args.eval_exclude_calibration_sizes != [CALIBRATION]
+    ):
+        raise ValueError("Expected ISIC Cal32 with all 2,562 non-calibration cases.")
+    dataset = open_dataset(args.data_roots[0])
+    seed = args.calibration_seed
+    pair = verified_draw(dataset.img_files, seed)
+    result = {"verified": True, "calibration_evaluation_overlap_count": 0}
+    for key, name, expected in zip(
+        ("calibration", "evaluation"), ("calibration", "evaluation_all_noncal"), pair
+    ):
+        path = Path(args.locked_manifest_dir) / f"seed{seed}_{name}.json"
+        if json.loads(path.read_text(encoding="utf-8")) != expected:
+            raise ValueError(f"ISIC manifest differs from the runtime split: {path.name}")
+        result[f"{key}_manifest"] = path.name
+        result[f"{key}_manifest_sha256"] = expected["manifest_sha256"]
+        result[f"{key}_domain_counts"] = expected["domain_counts"]
+        result[f"{key}_case_count"] = expected["case_count"]
+    return result
+
+
 def load_draw(data_root, seed):
     """Return ordered calibration and evaluation subsets, with lazy preprocessing."""
     dataset = open_dataset(data_root)

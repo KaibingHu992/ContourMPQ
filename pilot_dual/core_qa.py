@@ -43,7 +43,11 @@ def controlled_weight_parameters(encoder, expected_blocks=12):
 
 
 def block_weight_parameter_counts(encoder, expected_blocks=12):
-    """Read exact deployed Linear weight counts; floating-point biases are excluded."""
+    """Eq. (7) and Appendix D. Count weights p_g in each projection pair.
+
+    Biases stay in floating point. Attention contributes qkv and proj,
+    while the MLP contributes lin1 and lin2. Each pair has one weight bit.
+    """
     modules = encoder_weight_modules(encoder, expected_blocks=expected_blocks)
     counts = {}
     for block_index in range(int(expected_blocks)):
@@ -63,6 +67,7 @@ def block_weight_parameter_counts(encoder, expected_blocks=12):
 
 
 def weight_only_average_bits(attention_bits, mlp_bits, parameter_counts):
+    """Algorithm 1, line 12. Check sum(p_g * b_g) / sum(p_g) from Eq. (7)."""
     attention_bits = np.asarray(attention_bits, dtype=np.float64)
     mlp_bits = np.asarray(mlp_bits, dtype=np.float64)
     if attention_bits.shape != mlp_bits.shape:

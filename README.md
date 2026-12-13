@@ -13,7 +13,7 @@
 [![CI](https://github.com/KaibingHu992/ContourMPQ/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/KaibingHu992/ContourMPQ/actions/workflows/ci.yml)
 [![Preprint link pending](https://img.shields.io/badge/Preprint-link%20pending-lightgrey)](#citation-and-attribution)
 
-[Method](#method) · [Artifact coverage](#artifact-coverage) · [Quick start](#quick-start) · [Polyp results](#polyp-results) · [Reproduction guide](docs/reproduction.md)
+[Method](#method) · [Artifact coverage](#artifact-coverage) · [Quick start](#quick-start) · [Polyp results](#polyp-results) · [Reproduction guide](docs/reproduction.md) · [Algorithm 1 in code](docs/algorithm.md) · [Full-pool studies](docs/studies.md)
 
 </div>
 
@@ -38,13 +38,14 @@ The [paper replay](paper/README.md) uses released aggregate CSVs. The [CUDA repr
 | Figure 1 · method overview | Original artwork rendered above | Static paper artwork |
 | Figure 2 · probe visualization | Shown in the manuscript | Selected FP32 and probe traces are pending |
 | Figure 3 · qualitative comparison | Shown in the manuscript | Selected case predictions and adapted-baseline inputs are pending |
-| Table 1 · 1,960-case low-bit comparison | Reported in the manuscript | Separate baseline recipes and caches are pending |
+| Table 1 · 1,960-case low-bit comparison | [Per-draw settings and aggregation](docs/studies.md) | Uniform and ContourMPQ runners included. The other seven adapted methods require external runs. |
 | Table 2 · matched Polyp comparison | LaTeX table from released statistics | Matched CUDA runs, then `score` → `summarize` → `paper` |
 | Table 3 · Polyp block | LaTeX table with all 54 Polyp metric cells | Same matched Polyp pipeline |
-| Table 3 · ISIC block | [Input preprocessing and the three Cal32 splits](docs/isic.md) | `prepare-isic` verifies the inputs and rebuilds all six manifests. ISIC model runs and scoring are still pending. |
+| Table 3 · ISIC block | [Inputs and three Cal32 splits](docs/isic.md) | [Five quantized methods and the FP32 reference](docs/studies.md) with `run --dataset isic` and `study isic` |
 | Figures 4–5 · paired effects | Original PGFPlots figures with all 12 draw values | Same matched Polyp pipeline |
 | Appendix · 1,249-case paired intervals | LaTeX table from released statistics | Same matched Polyp pipeline |
-| Appendix · 1,960-case comparisons and radius sensitivity | Reported in the manuscript | The scorer supports the 1,960-case cohort. Separate aggregation and radius study assets are pending. |
+| Appendix · Table S2 | [Contextual comparison](docs/studies.md) | `study context` aggregates per-case results, including the externally run adapted baselines. |
+| Appendix · Table S3 | [Post-hoc radius study](docs/studies.md) | `run --radius` and `study radius` reproduce the four radii and the paired radius-three versus radius-two intervals. |
 
 ## Quick start
 
@@ -87,7 +88,7 @@ PDF rendering uses pdfLaTeX. [Paper artifact guide](paper/README.md) · [Run the
 
 | Path | Contents |
 | --- | --- |
-| [contourmpq/](contourmpq/) | Command line interface, ISIC data preparation, surface metrics, and paired statistics |
+| [contourmpq/](contourmpq/) | Experiment commands, ISIC inputs, full-pool analysis, surface metrics and paired statistics |
 | [pilot_dual/](pilot_dual/) | Matched quantization methods and bit allocation |
 | [pilot_phase1/](pilot_phase1/) | Polyp data loader and legacy metrics |
 | [segment_anything/](segment_anything/) | Adapted model code used by MedSAM |
