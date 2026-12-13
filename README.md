@@ -41,7 +41,7 @@ The [paper replay](paper/README.md) uses released aggregate CSVs. The [CUDA repr
 | Table 1 · 1,960-case low-bit comparison | Reported in the manuscript | Separate baseline recipes and caches are pending |
 | Table 2 · matched Polyp comparison | LaTeX table from released statistics | Matched CUDA runs, then `score` → `summarize` → `paper` |
 | Table 3 · Polyp block | LaTeX table with all 54 Polyp metric cells | Same matched Polyp pipeline |
-| Table 3 · ISIC block | Reported in the manuscript | Separate ISIC calibration and evaluation workflow is pending |
+| Table 3 · ISIC block | [Input preprocessing and the three Cal32 splits](docs/isic.md) | `prepare-isic` verifies the inputs and rebuilds all six manifests. ISIC model runs and scoring are still pending. |
 | Figures 4–5 · paired effects | Original PGFPlots figures with all 12 draw values | Same matched Polyp pipeline |
 | Appendix · 1,249-case paired intervals | LaTeX table from released statistics | Same matched Polyp pipeline |
 | Appendix · 1,960-case comparisons and radius sensitivity | Reported in the manuscript | The scorer supports the 1,960-case cohort. Separate aggregation and radius study assets are pending. |
@@ -87,7 +87,7 @@ PDF rendering uses pdfLaTeX. [Paper artifact guide](paper/README.md) · [Run the
 
 | Path | Contents |
 | --- | --- |
-| [contourmpq/](contourmpq/) | Command line interface, surface metrics, and paired statistics |
+| [contourmpq/](contourmpq/) | Command line interface, ISIC data preparation, surface metrics, and paired statistics |
 | [pilot_dual/](pilot_dual/) | Matched quantization methods and bit allocation |
 | [pilot_phase1/](pilot_phase1/) | Polyp data loader and legacy metrics |
 | [segment_anything/](segment_anything/) | Adapted model code used by MedSAM |

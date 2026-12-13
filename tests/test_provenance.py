@@ -26,7 +26,7 @@ def test_git_inventory_tracks_additions_deletions_and_content(tmp_path, monkeypa
     (tmp_path / "ignored.txt").write_text("not in the release\n")
     modified = tmp_path / "README.md"
     deleted = tmp_path / "old.txt"
-    modified.write_text("original\n")
+    modified.write_bytes(b"original\n")
     deleted.touch()
 
     assert provenance.main(["--refresh"]) == 0

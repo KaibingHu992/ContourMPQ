@@ -157,9 +157,21 @@ def paper(args):
     return 0
 
 
+def prepare_isic(args):
+    from .isic import prepare
+
+    print(json.dumps(prepare(args.data_root, args.output), indent=2))
+    return 0
+
+
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="Reproduce the ContourMPQ Polyp results.")
+    parser = argparse.ArgumentParser(description="Reproduce the ContourMPQ experiments.")
     commands = parser.add_subparsers(dest="command", required=True)
+
+    isic = commands.add_parser("prepare-isic", help="Verify ISIC 2018 inputs and rebuild Table 3 splits.")
+    isic.add_argument("--data-root", type=absolute_path, required=True, help="Folder with images/ and masks/.")
+    isic.add_argument("--output", type=absolute_path, required=True, help="New directory for six manifests.")
+    isic.set_defaults(action=prepare_isic)
 
     runner = commands.add_parser("run", help="Run one method for one calibration draw on CUDA.")
     runner.add_argument("--method", choices=METHODS, required=True)
