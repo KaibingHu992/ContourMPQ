@@ -4,11 +4,25 @@ The commands run the AvgW3/A3 accuracy comparison on the three Polyp datasets, u
 
 [Algorithm 1 in code](algorithm.md) maps the probes and bit solver to the paper. [Full-pool studies](studies.md) covers ISIC, the contextual baselines and the post-hoc band-radius comparison.
 
-## Install the environment
+## Hardware and software used for the paper
 
-Use Python 3.12 for the released dependencies. Install `'.[analysis]'` for mask scoring and bootstrapping.
+The main comparison on the 1,249-case Polyp holdout used the same NVIDIA GeForce RTX 4090 system for ContourMPQ and Global-MSE. We replayed their frozen bit allocations on that system. The FP32 and Weighted-Boundary results also came from RTX 4090 replays.
 
-For matched quantization, use Linux and a CUDA-capable NVIDIA GPU. The archived experiments used PyTorch 2.7.1 and torchvision 0.22.1 with CUDA 12.8, plus Brevitas 0.12.0. Install the CUDA wheels before the evaluation extra so pip reuses the CUDA builds. [PyTorch installation instructions](https://pytorch.org/get-started/previous-versions/)
+| Component | Archived RTX 4090 environment |
+| --- | --- |
+| Hardware | 24 GiB of memory per GPU, two Intel Xeon Platinum 8352V CPUs, approximately 125 GiB of system RAM |
+| System | Ubuntu 22.04.4 LTS, Linux 5.15.0-25-generic, NVIDIA driver 535.274.02 |
+| Runtime | Python 3.8.20, PyTorch 2.4.1+cu121, torchvision 0.19.1, CUDA 12.1, cuDNN 9.1 |
+| Model and quantization | Brevitas 0.12.0, timm 0.5.4 |
+| Analysis and imaging | NumPy 1.24.4, SciPy 1.8.1, scikit-image 0.19.3, Pillow 9.2.0 |
+
+Uniform W3/A3 uses a fixed set of archived predictions. Inverse-slope combines archived predictions for seeds 43–45 with RTX 5090 runs for seeds 46–54 (PyTorch 2.7.1, torchvision 0.22.1, CUDA 12.8). See the `source` column in [Table 2](../reference/table-2-polyp-holdout1249.csv) and `reference_source` in the [paired effects](../reference/paired-holdout-effects.csv). Pairing cases and calibration draws does not control for hardware differences. The paper reports the B200 evaluations and timing measurements separately.
+
+## Install the public release
+
+Use Python 3.12 for the public package. Its pinned dependencies differ from the archived RTX 4090 environment above. Install `'.[analysis]'` for mask scoring and bootstrapping.
+
+For matched quantization, use Linux and a CUDA-capable NVIDIA GPU. Install the CUDA wheels before the evaluation extra so pip reuses the CUDA builds. [PyTorch installation instructions](https://pytorch.org/get-started/previous-versions/)
 
 ~~~bash
 python3.12 -m venv .venv
